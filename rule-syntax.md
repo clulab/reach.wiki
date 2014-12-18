@@ -38,3 +38,31 @@ alternation is supported: |
 parenthesis are supported for grouping
 
 named captures are supported: (?<name> pattern)
+
+# dependency pattern
+
+outgoing dependency: >stringmatcher or stringmatcher (> char is implicit)
+
+incoming dependency: <stringmatcher
+
+quantifiers: ?, *, +
+
+groups: ()
+
+alternation: |
+
+at any point in the pattern you can specify a token constraint
+
+a complete pattern specifies a trigger using a token pattern
+and some arguments using dependency patterns
+
+trigger: /pat/
+theme: nsubj
+
+# rules
+
+rules are written in yaml
+
+fields are:
+
+name, priority, label, action, type, pattern
