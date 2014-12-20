@@ -1,3 +1,5 @@
+The following are the entities, events, attributes, and relations currently recognized by the Visualizer web application. These object types are pre-configured in the Visualizer javascript for display via the BRAT javascript client.
+
 === ENTITIES:
 ----
   type: Cellular_component
