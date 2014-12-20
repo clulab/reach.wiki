@@ -1,5 +1,12 @@
 The following are the entities, events, attributes, and relations currently recognized by the Visualizer web application. These object types are pre-configured in the Visualizer javascript for display via the BRAT javascript client.
 
+==== Key
+[horizontal]
+*type*:: the token, expected in the BRAT standoff, which identifies this object
+*labels*:: the abbreviations which can be displayed for instances of this type (which one is used depends on the width of the text span to be displayed)
+*args*:: the types and labels of the arguments expected for this type in the BRAT standoff
+
+
 === ENTITIES:
 ----
   type: Cellular_component
