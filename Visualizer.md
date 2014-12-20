@@ -1,18 +1,19 @@
-`ENTITIES:`
-  `type: Cellular_component`
-  `labels: [Cellular_component, CellComp, CC]`
+ENTITIES:
 
-  `type: Simple_chemical`
-  `labels: [Simple_chemical, Chemical, Chem]`
+  type: Cellular_component
+  labels: [Cellular_component, CellComp, CC]
 
-  `type: Site`
-  `labels: [Site, Si]`
+  type: Simple_chemical
+  labels: [Simple_chemical, Chemical, Chem]
 
-  `type: Gene_or_gene_product`
-  `labels: [Gene_or_gene_product, Gene_GP, GGP]`
+  type: Site
+  labels: [Site, Si]
 
-  `type: Protein`
-  `labels: [Protein, Pro, P]`
+  type: Gene_or_gene_product
+  labels: [Gene_or_gene_product, Gene_GP, GGP]
 
-  `type: Complex`
-  `labels: [Protein_Complex, Complex, Cplx]`
+  type: Protein
+  labels: [Protein, Pro, P]
+
+  type: Complex
+  labels: [Protein_Complex, Complex, Cplx]
