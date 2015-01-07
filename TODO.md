@@ -1,3 +1,5 @@
+### post-processing
+
 Currently the system uses the engine to generate all mentions and then applies a post-processing step to
 the mention sequence.
 
@@ -8,3 +10,18 @@ Ideally, it should apply the post-processing step after each engine iteration.
 - The post-processed mentions should be added to the state
 
 This would allow the rules in next iterations to match the post-processed mentions.
+
+### types
+
+Add syntax to rules to specify the mention type:
+
+```
+theme: Protein = dobj | nsubj
+```
+
+Add syntax for capturing mentions in surface rules:
+
+```
+(?<victim> @Person) was kidnapped by (?<terrorist> @Person)
+```
+
