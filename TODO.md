@@ -11,6 +11,10 @@ Ideally, it should apply the post-processing step after each engine iteration.
 
 This would allow the rules in next iterations to match the post-processed mentions.
 
+### ActionMirror
+
+action mirror is not thread safe
+
 ### types
 
 Add syntax to rules to specify the mention type:
