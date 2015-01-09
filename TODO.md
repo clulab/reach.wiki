@@ -28,4 +28,4 @@ Named captures only capture a single token interval. Ideally they should be able
 
 Make sure that the titles have a period in the generated text file. Titles don't carry a period at the end and this creates noise in the parsing.
 
-Example: `Monoubiquitination of Ras Inhibits GAP Mediated Hydrolysis *.* In cells, the nucleotide bound state of Ras is regulated both by GEFs, which increase the rate of GDP dissociation, and GAPs, which enhance the rate of GTP hydrolysis.`
+Example: `Monoubiquitination of Ras Inhibits GAP Mediated Hydrolysis ***.*** In cells, the nucleotide bound state of Ras is regulated both by GEFs, which increase the rate of GDP dissociation, and GAPs, which enhance the rate of GTP hydrolysis.`
