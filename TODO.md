@@ -36,3 +36,7 @@ Add `^` and `$` operators to surface patterns for matching the start and end of 
 ### Named captures
 
 Named captures only capture a single token interval. Ideally they should be able to capture a sequence of intervals.
+
+### Unicode
+
+BioProcessor (maybe all processors) should normalize unicode characters. We have already had problems with all the different unicode hyphens.
