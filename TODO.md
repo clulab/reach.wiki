@@ -1,3 +1,7 @@
+### `RuleShell`
+1. add `Try` `Except` for rule reloading
+2. add support for local history file `.rulershell`
+
 ### Unicode
 
 BioProcessor (maybe all processors) should normalize unicode characters. We have already had problems with all the different unicode hyphens.
