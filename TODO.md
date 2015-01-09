@@ -24,6 +24,6 @@ Add `^` and `$` operators to surface patterns for matching the start and end of 
 
 Named captures only capture a single token interval. Ideally they should be able to capture a sequence of intervals.
 
-### Titles
+### Title periods
 
 Make sure that the titles have a period in the generated text file. Titles don't carry a period at the end and this creates noise in the parsing.
