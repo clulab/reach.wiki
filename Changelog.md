@@ -1,1 +1,2 @@
+- ActionMirror and Banner are now thread-safe (8-1-2015)
 - mention post-processing is now done after each engine iteration. (8-1-2015)
