@@ -5,7 +5,7 @@
 ### Unicode
 
 BioProcessor (maybe all processors) should normalize unicode characters. We have already had problems with all the different unicode hyphens.
-
+> 
 ### types
 
 Add syntax to rules to specify the mention type:
@@ -34,6 +34,4 @@ Make sure that the titles have a period in the generated text file. Titles don't
 
 Example: 
 
-```
-Monoubiquitination of Ras Inhibits GAP Mediated Hydrolysis In cells, the nucleotide bound state of Ras is regulated both by GEFs, which increase the rate of GDP dissociation, and GAPs, which enhance the rate of GTP hydrolysis.
-```
+> Monoubiquitination of Ras Inhibits GAP Mediated Hydrolysis In cells, the nucleotide bound state of Ras is regulated both by GEFs, which increase the rate of GDP dissociation, and GAPs, which enhance the rate of GTP hydrolysis.
