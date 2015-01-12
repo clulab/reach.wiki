@@ -5,7 +5,7 @@
 ### Unicode
 
 BioProcessor (maybe all processors) should normalize unicode characters. We have already had problems with all the different unicode hyphens.
-> 
+
 ### types
 
 Add syntax to rules to specify the mention type:
