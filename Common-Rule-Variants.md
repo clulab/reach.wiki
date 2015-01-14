@@ -1,3 +1,5 @@
+For any rule you construct, consider the following syntactic variations. Note that most of these examples are made up, so don't take the specific wording too seriously.
+
 ## Declarative
 The theme (the thing acted on by the verb) is the direct object of a verb.
 
@@ -100,20 +102,20 @@ Example: "its many abnormal phenotypes can be rescued via overexpressing Pde2, a
         cause: <rcmod (<appos)? [mention=/Simple_chemical|Gene_or_gene_product/]
 
 ## Object Relative Clause (with optional Apposition)
-Example: "We measured transcription activation in the presence of cAMP, which is bound by CRP."
+Example: "We measured transcription activation in the presence of cAMP, which is hydrolyzed by CRP."
 
-Example: "We measured transcription activation in the presence of cAMP, a regulatory protein that is bound by CRP."
+Example: "We measured transcription activation in the presence of cAMP, a regulatory protein that is hydrolyzed by CRP."
 
-    name: binding_objrel
+    name: hydrolysis_objrel
       priority: 4
-      action: mkSimpleEvent
-      example: "We measured transcription activation in the presence of cAMP, which is bound by CRP."
+      action: mkHydrolysis
+      example: "We measured transcription activation in the presence of cAMP, which is hydrolyzed by CRP."
       type: dependency
-      label: Binding
+      label: Hydrolysis
       pattern: |
         trigger: [word=/(?i)^bound/ & tag=/^V/]
         theme: <rcmod (<appos)? [mention=/Gene_or_gene_product|Complex/]
-        cause: agent [mention=/Gene_or_gene_product|Complex/]
+        cause: agent [mention=/Simple_chemical|Gene_or_gene_product/]
 
 
 ## Paraphrastic Causative
