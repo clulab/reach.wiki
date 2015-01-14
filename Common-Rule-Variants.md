@@ -3,13 +3,13 @@ For any rule you construct, consider the following syntactic variations. Note th
 ## Declarative
 The theme (the thing acted on by the verb) is the direct object of a verb.
 
-Example: "Smurf1 and Smurf2 degrade and ubiquinate Rhoa"
+Example: "Smurf1 and Smurf2 degrade and ubiquinate RhoA"
 
 
     name: degradation_decl
       priority: 4
       action: mkDegradation
-      example: "Smurf1 and Smurf2 degrade and ubiquinate Rhoa"
+      example: "Smurf1 and Smurf2 degrade and ubiquinate RhoA"
       type: dependency
       label: Degradation
       pattern: |
@@ -113,7 +113,7 @@ Example: "We measured transcription activation in the presence of cAMP, a regula
       type: dependency
       label: Hydrolysis
       pattern: |
-        trigger: [word=/(?i)^bound/ & tag=/^V/]
+        trigger: [word=/(?i)^hydrolyz/ & tag=/^V/]
         theme: <rcmod (<appos)? [mention=/Gene_or_gene_product|Complex/]
         cause: agent [mention=/Simple_chemical|Gene_or_gene_product/]
 
