@@ -44,7 +44,7 @@ Example: "The ubiquitination and degradation of RhoA by Smurf1 and Smurf2 increa
       type: dependency
       label: Degradation
       pattern: |
-        trigger: [word=/(?i)^degrad/ & tag=/^NN/]
+        trigger: [word=/(?i)^degrad/ & tag=/^N/]
         theme: <conj_and* (prep_by) prep_of [mention=/Gene_or_gene_product|Complex/]
         cause: <conj_and* prep_by [mention=/Simple_chemical|Gene_or_gene_product/]
 
@@ -63,7 +63,7 @@ Example: "We compared the rate of GTP hydrolysis for Ras and mUbRas..."
       type: dependency
       label: Degradation
       pattern: |
-        trigger: [word=/(?i)^degrad/ & tag=/^NN/]
+        trigger: [word=/(?i)^degrad/ & tag=/^N/]
         theme: <conj_and* nn [mention=/Gene_or_gene_product|Complex/]
         cause: <conj_and* (prep_by | prep_for) [mention=/Simple_chemical|Gene_or_gene_product/]
 
@@ -79,9 +79,42 @@ Example: "Smurf1 ubiquitination and degradation of RhoA increased."
       type: dependency
       label: Degradation
       pattern: |
-        trigger: [word=/(?i)^degrad/ & tag=/^NN/]
+        trigger: [word=/(?i)^degrad/ & tag=/^N/]
         theme: <conj_and* prep_of [mention=/Gene_or_gene_product|Complex/]
         cause: <conj_and* nn [mention=/Simple_chemical|Gene_or_gene_product/]
+
+## Subject Relative Clause (with optional Apposition)
+Example: "Its many abnormal phenotypes can be rescued via Pde2, which specifically hydrolyzes cAMP."
+
+Example: "its many abnormal phenotypes can be rescued via overexpressing Pde2, a phosphodiesterase that specifically hydrolyzes cAMP."
+
+    name: hydrolysis_subjrel
+      priority: 4
+      action: mkHydrolysis
+      example: "Its many abnormal phenotypes can be rescued via Pde2, which specifically hydrolyzes cAMP."
+      type: dependency
+      label: Hydrolysis
+      pattern: |
+        trigger: [word=/(?i)^hydrolyz/ & tag=/^V/]
+        theme: dobj [mention=/Gene_or_gene_product|Complex/]
+        cause: <rcmod (<appos)? [mention=/Simple_chemical|Gene_or_gene_product/]
+
+## Object Relative Clause (with optional Apposition)
+Example: "We measured transcription activation in the presence of cAMP, which is bound by CRP."
+
+Example: "We measured transcription activation in the presence of cAMP, a regulatory protein that is bound by CRP."
+
+    name: binding_objrel
+      priority: 4
+      action: mkSimpleEvent
+      example: "We measured transcription activation in the presence of cAMP, which is bound by CRP."
+      type: dependency
+      label: Binding
+      pattern: |
+        trigger: [word=/(?i)^bound/ & tag=/^V/]
+        theme: <rcmod (<appos)? [mention=/Gene_or_gene_product|Complex/]
+        cause: agent [mention=/Gene_or_gene_product|Complex/]
+
 
 ## Paraphrastic Causative
 The trigger is separated from an entity by a verb.
