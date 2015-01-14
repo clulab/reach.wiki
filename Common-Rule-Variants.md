@@ -1,21 +1,20 @@
-==== Declarative
+# Declarative
 The theme (the thing acted on by the verb) is the direct object of a verb.
 Example: "Smurf1 and Smurf2 degrade and ubiquinate Rhoa"
 
-----
-name: degradation_decl
-  priority: 4
-  action: mkDegradation
-  example: "Smurf1 and Smurf2 degrade and ubiquinate Rhoa"
-  type: dependency
-  label: Degradation
-  pattern: |
-    trigger: [word=/(?i)^degrad/ & tag=/^V/]
-    theme: dobj [mention=/Gene_or_gene_product|Complex/]
-    cause: nsubj [mention=/Simple_chemical|Gene_or_gene_product/]
-----
 
-==== Passive
+    name: degradation_decl
+      priority: 4
+      action: mkDegradation
+      example: "Smurf1 and Smurf2 degrade and ubiquinate Rhoa"
+      type: dependency
+      label: Degradation
+      pattern: |
+        trigger: [word=/(?i)^degrad/ & tag=/^V/]
+        theme: dobj [mention=/Gene_or_gene_product|Complex/]
+        cause: nsubj [mention=/Simple_chemical|Gene_or_gene_product/]
+
+# Passive
 The theme is the syntactic subject of a verb phrase.
 Example: "RhoA is ubiquitinated and degraded by Smurf1 and Smurf2"
 
