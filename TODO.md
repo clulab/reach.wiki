@@ -1,6 +1,5 @@
 ### `RuleShell`
-1. add `Try` `Except` for rule reloading
-2. add support for local history file `.rulershell`
+1. add support for local history file `.rulershell`
 
 ### Unicode
 
