@@ -1,4 +1,4 @@
-### `RuleShell`
+### `RulerShell`
 1. add support for local history file `.rulershell`
 
 ### Unicode
