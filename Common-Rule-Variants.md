@@ -124,3 +124,7 @@ The trigger is separated from an entity by a verb.
 Example: "Smurf1 causes the degradation of RhoA."
 
 Example: "The degradation of RhoA is catalyzed by Smurf1."
+
+## Combinations of the Above
+
+Appositive subject relative plus passivization: "Pde2, which has been found to hydrolyze Ras, activates MEK."
