@@ -1,0 +1,92 @@
+==== Declarative
+The theme (the thing acted on by the verb) is the direct object of a verb.
+Example: "Smurf1 and Smurf2 degrade and ubiquinate Rhoa"
+
+----
+name: degradation_decl
+  priority: 4
+  action: mkDegradation
+  example: "Smurf1 and Smurf2 degrade and ubiquinate Rhoa"
+  type: dependency
+  label: Degradation
+  pattern: |
+    trigger: [word=/(?i)^degrad/ & tag=/^V/]
+    theme: dobj [mention=/Gene_or_gene_product|Complex/]
+    cause: nsubj [mention=/Simple_chemical|Gene_or_gene_product/]
+----
+
+==== Passive
+The theme is the syntactic subject of a verb phrase.
+Example: "RhoA is ubiquitinated and degraded by Smurf1 and Smurf2"
+
+----
+name: degradation_pass
+  priority: 4
+  action: mkDegradation
+  example: "RhoA is ubiquitinated and degraded by Smurf1 and Smurf2"
+  type: dependency
+  label: Degradation
+  pattern: |
+    trigger: [word=/(?i)^degrad/ & tag=/^V/]
+    theme: nsubjpass [mention=/Gene_or_gene_product|Complex/]
+    cause: agent [mention=/Simple_chemical|Gene_or_gene_product/]
+----
+
+
+==== Prepositional Nominalization 
+The trigger is in noun form and entities are in prepositional phrases. Note that because of the difficulty of prepositional attachment, the parse will usually be wrong, so be sure to run examples through the visualizer and/or use a surface rule.
+Example: "The ubiquitination and degradation of RhoA by Smurf1 and Smurf2 increased."
+
+----
+name: degradation_prepnom
+  priority: 4
+  action: mkDegradation
+  example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
+  type: dependency
+  label: Degradation
+  pattern: |
+    trigger: [word=/(?i)^degrad/ & tag=/^NN/]
+    theme: <conj_and* (prep_by) prep_of [mention=/Gene_or_gene_product|Complex/]
+    cause: <conj_and* prep_by [mention=/Simple_chemical|Gene_or_gene_product/]
+----
+
+
+==== Object Nominalization 
+The trigger is in noun form and with the theme in NN attachment.
+Example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
+Example: "We compared the rate of GTP hydrolysis for Ras and mUbRas..."
+
+----
+name: degradation_objnom
+  priority: 4
+  action: mkDegradation
+  example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
+  type: dependency
+  label: Degradation
+  pattern: |
+    trigger: [word=/(?i)^degrad/ & tag=/^NN/]
+    theme: <conj_and* nn [mention=/Gene_or_gene_product|Complex/]
+    cause: <conj_and* (prep_by | prep_for) [mention=/Simple_chemical|Gene_or_gene_product/]
+----
+
+==== Subject Nominalization 
+The trigger is in noun form and with the cause in NN attachment.
+Example: "Smurf1 ubiquitination and degradation of RhoA increased."
+
+----
+name: degradation_subjnom
+  priority: 4
+  action: mkDegradation
+  example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
+  type: dependency
+  label: Degradation
+  pattern: |
+    trigger: [word=/(?i)^degrad/ & tag=/^NN/]
+    theme: <conj_and* prep_of [mention=/Gene_or_gene_product|Complex/]
+    cause: <conj_and* nn [mention=/Simple_chemical|Gene_or_gene_product/]
+----
+
+==== Paraphrastic Causative
+The trigger is separated from an entity by a verb.
+Example: "Smurf1 causes the degradation of RhoA."
+Example: "The degradation of RhoA is catalyzed by Smurf1."
