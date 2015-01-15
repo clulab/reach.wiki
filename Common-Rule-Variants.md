@@ -42,12 +42,12 @@ Example: "The ubiquitination and degradation of RhoA by Smurf1 and Smurf2 increa
     name: degradation_prepnom
       priority: 4
       action: mkDegradation
-      example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
+      example: "The ubiquitination and degradation of RhoA by Smurf1 and Smurf2 increased."
       type: dependency
       label: Degradation
       pattern: |
         trigger: [word=/(?i)^degrad/ & tag=/^N/]
-        theme: <conj_and* (prep_by) prep_of [mention=/Gene_or_gene_product|Complex/]
+        theme: <conj_and* prep_of [mention=/Gene_or_gene_product|Complex/]
         cause: <conj_and* prep_by [mention=/Simple_chemical|Gene_or_gene_product/]
 
 
