@@ -1,6 +1,3 @@
-### `RulerShell`
-1. add support for local history file `.rulershell`
-
 ### Unicode
 
 BioProcessor (maybe all processors) should normalize unicode characters. We have already had problems with all the different unicode hyphens.
