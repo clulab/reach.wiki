@@ -1,3 +1,6 @@
+### Bindings
+Shouldn't binding rules attempt to identify the result of a binding?  
+
 ### Unicode
 
 BioProcessor (maybe all processors) should normalize unicode characters. We have already had problems with all the different unicode hyphens.
