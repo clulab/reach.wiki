@@ -1,5 +1,5 @@
 ### Bindings
-Shouldn't binding rules attempt to identify the result of a binding?  
+Shouldn't binding rules attempt to identify the result of a binding?  Perhaps we could scaffold using binding event mentions as triggers (i.e. `Protein_with_site` approach)?
 
 ### Unicode
 
