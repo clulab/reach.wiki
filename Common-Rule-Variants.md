@@ -6,7 +6,7 @@ The theme (the thing acted on by the verb) is the direct object of a verb.
 Example: "Smurf1 and Smurf2 degrade and ubiquinate RhoA"
 
 
-    name: degradation_decl
+    - name: degradation_decl
       priority: 4
       action: mkDegradation
       example: "Smurf1 and Smurf2 degrade and ubiquinate RhoA"
@@ -22,7 +22,7 @@ The theme is the syntactic subject of a verb phrase.
 
 Example: "RhoA is ubiquitinated and degraded by Smurf1 and Smurf2"
 
-    name: degradation_pass
+    - name: degradation_pass
       priority: 4
       action: mkDegradation
       example: "RhoA is ubiquitinated and degraded by Smurf1 and Smurf2"
@@ -39,7 +39,7 @@ The trigger is in noun form and entities are in prepositional phrases. Note that
 
 Example: "The ubiquitination and degradation of RhoA by Smurf1 and Smurf2 increased."
 
-    name: degradation_prepnom
+    - name: degradation_prepnom
       priority: 4
       action: mkDegradation
       example: "The ubiquitination and degradation of RhoA by Smurf1 and Smurf2 increased."
@@ -58,7 +58,7 @@ Example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
 
 Example: "We compared the rate of GTP hydrolysis for Ras and mUbRas..."
 
-    name: degradation_objnom
+    - name: degradation_objnom
       priority: 4
       action: mkDegradation
       example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
@@ -74,7 +74,7 @@ The trigger is in noun form and with the cause in NN attachment.
 
 Example: "Smurf1 ubiquitination and degradation of RhoA increased."
 
-    name: degradation_subjnom
+    - name: degradation_subjnom
       priority: 4
       action: mkDegradation
       example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
@@ -90,7 +90,7 @@ Example: "Its many abnormal phenotypes can be rescued via Pde2, which specifical
 
 Example: "its many abnormal phenotypes can be rescued via overexpressing Pde2, a phosphodiesterase that specifically hydrolyzes cAMP."
 
-    name: hydrolysis_subjrel
+    - name: hydrolysis_subjrel
       priority: 4
       action: mkHydrolysis
       example: "Its many abnormal phenotypes can be rescued via Pde2, which specifically hydrolyzes cAMP."
@@ -106,7 +106,7 @@ Example: "We measured transcription activation in the presence of cAMP, which is
 
 Example: "We measured transcription activation in the presence of cAMP, a regulatory protein that is hydrolyzed by CRP."
 
-    name: hydrolysis_objrel
+    - name: hydrolysis_objrel
       priority: 4
       action: mkHydrolysis
       example: "We measured transcription activation in the presence of cAMP, which is hydrolyzed by CRP."
