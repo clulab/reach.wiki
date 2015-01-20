@@ -77,7 +77,7 @@ Example: "Smurf1 ubiquitination and degradation of RhoA increased."
     - name: degradation_subjnom
       priority: 4
       action: mkDegradation
-      example: "RhoA ubiquitination and degradation by Smurf1 and Smurf2 increased."
+      example: "Smurf1 ubiquitination and degradation of RhoA increased."
       type: dependency
       label: Degradation
       pattern: |
