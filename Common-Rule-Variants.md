@@ -13,7 +13,7 @@ Example: "Smurf1 and Smurf2 degrade and ubiquinate RhoA"
       type: dependency
       label: Degradation
       pattern: |
-        trigger: [word=/(?i)^degrad/ & tag=/^V/]
+        trigger: [word=/(?i)^degrad/ & tag=/^VB[^N]?/]
         theme: dobj [mention=/Gene_or_gene_product|Complex/]
         cause: nsubj [mention=/Simple_chemical|Gene_or_gene_product/]
 
@@ -29,7 +29,7 @@ Example: "RhoA is ubiquitinated and degraded by Smurf1 and Smurf2"
       type: dependency
       label: Degradation
       pattern: |
-        trigger: [word=/(?i)^degrad/ & tag=/^V/]
+        trigger: [word=/(?i)^degrad/ & tag=/^VBN/]
         theme: nsubjpass [mention=/Gene_or_gene_product|Complex/]
         cause: agent [mention=/Simple_chemical|Gene_or_gene_product/]
 
@@ -97,7 +97,7 @@ Example: "its many abnormal phenotypes can be rescued via overexpressing Pde2, a
       type: dependency
       label: Hydrolysis
       pattern: |
-        trigger: [word=/(?i)^hydrolyz/ & tag=/^V/]
+        trigger: [word=/(?i)^hydrolyz/ & tag=/^VB[^N]?/]
         theme: dobj [mention=/Gene_or_gene_product|Complex/]
         cause: <rcmod (<appos)? [mention=/Simple_chemical|Gene_or_gene_product/]
 
@@ -113,7 +113,7 @@ Example: "We measured transcription activation in the presence of cAMP, a regula
       type: dependency
       label: Hydrolysis
       pattern: |
-        trigger: [word=/(?i)^hydrolyz/ & tag=/^V/]
+        trigger: [word=/(?i)^hydrolyz/ & tag=/^VB[^N]?/]
         theme: <rcmod (<appos)? [mention=/Gene_or_gene_product|Complex/]
         cause: agent [mention=/Simple_chemical|Gene_or_gene_product/]
 
