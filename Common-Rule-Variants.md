@@ -113,7 +113,7 @@ Example: "We measured transcription activation in the presence of cAMP, a regula
       type: dependency
       label: Hydrolysis
       pattern: |
-        trigger: [word=/(?i)^hydrolyz/ & tag=/^VB[^N]?/]
+        trigger: [word=/(?i)^hydrolyz/ & tag=VBN]
         theme: <rcmod (<appos)? [mention=/Gene_or_gene_product|Complex/]
         cause: agent [mention=/Simple_chemical|Gene_or_gene_product/]
 
