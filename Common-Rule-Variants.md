@@ -121,6 +121,13 @@ Example: "We measured transcription activation in the presence of cAMP, a regula
         theme: <rcmod (<appos)? [mention=/Gene_or_gene_product|Complex/]
         cause: agent [mention=/Simple_chemical|Gene_or_gene_product/]
 
+## Subject Apposition
+
+Example: "Via yeast two-hybrid screening, we found that a novel protein, A20, binds to ABIN."
+
+## Object Apposition
+
+Example: "Via yeast two-hybrid screening, we found that A20 binds to a novel protein, ABIN"
 
 ## Paraphrastic Causative
 The trigger is separated from an entity by a verb.
