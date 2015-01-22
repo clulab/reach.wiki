@@ -1,15 +1,19 @@
 For any rule you construct, consider the following syntactic variations. Note that most of these examples are made up, so don't take the specific wording too seriously.
 
+Don't forget to include all synonyms for a reaction that have the same syntax! E.g. make sure to match 'transport' as well as 'translocation' and 'trafficking' if these have functionally identical meanings.
+
+Don't forget to exclude similar words you don't want to match, e.g. a trigger of word=/phosphor/ will match 'dephosphorylate'.
+
 ## Declarative
 The theme (the thing acted on by the verb) is the direct object of a verb.
 
-Example: "Smurf1 and Smurf2 degrade and ubiquinate RhoA"
+Example: "Smurf1 and Smurf2 degrade and ubiquitinate RhoA"
 
 
     - name: degradation_decl
       priority: 4
       action: mkDegradation
-      example: "Smurf1 and Smurf2 degrade and ubiquinate RhoA"
+      example: "Smurf1 and Smurf2 degrade and ubiquitinate RhoA"
       type: dependency
       label: Degradation
       pattern: |
