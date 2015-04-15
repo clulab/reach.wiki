@@ -13,11 +13,16 @@
 `Family` | | _TODO: add this guy_
 
 
-# Entities
+# Writing rules
+
+When a rule takes multiple labels, the convention is order them in decreasing specificity.  We currently use the first label in the sequence to populate the `label` field of the `Mention`.
+
  I want to write a rule for a ... | Labels you should use                   
 ----------------------------------|---------------------------------------
 `Simple_chemical` | `Simple_chemical`, `BioChemicalEntity`
 `Protein` (from `Uniprot`, for example) | `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
+`Phosphorylation` | `Phosphorylation`, `Event`
+`Hydroxylation` | `Hydroxylation`, `Event`
 
 
 # `.tsv` kb => rules
@@ -29,4 +34,3 @@ KB | Labels
 `ProteinFamilies.tsv` | ??
 `uniprot-subcellular-locations.tsv` | ??
 `GO-subcellular-locations.tsv` | ??
-
