@@ -1,16 +1,17 @@
 # A quick look at our current "ontology"
  Label | Hyponyms | Notes                 
 ----------------------------------|---------------------------------------|-----------------------------
-`BioChemicalEntity` | `MacroMolecule`, `Gene_or_gene_product`, `Protein`, `Protein_with_site`, `Complex`, `Simple_chemical`
-`MacroMolecule` |  `Gene_or_gene_product`, `Protein`, `Complex`
-`Simple_chemical` | n/a
-`Protein` | n/a
-`Gene_or_gene_product` | n/a
-`Site` | n/a
-`Cellular_component` | n/a | _no hypernyms in current ontology_
-`Event` | `Phosphorylation`, `Ubiquitination`, `Hydroxylation`, `Hydrolysis`, `Binding`, `Transcription`, `Transport`, `Degradation`, `Exchange`, `Positive_regulation`, `Negative_regulation` | _Catch-all for simple and recursive events_
-`Regulation` | `Positive_regulation`, `Negative_regulation`
-`Family` | | _TODO: add this guy_
+`BioChemicalEntity` | `MacroMolecule`, `Gene_or_gene_product`, `Protein`, `Protein_with_site`, `Complex`, `Simple_chemical`, `Unresolved`
+`MacroMolecule` |  `Gene_or_gene_product`, `Protein`, `Complex`, `Unresolved`
+`Simple_chemical` | `Unresolved`
+`Protein` | `Unresolved`
+`Gene_or_gene_product` | `Unresolved`
+`Site` | `Unresolved`
+`Cellular_component` | `Unresolved` | 
+`Event` | `Phosphorylation`, `Ubiquitination`, `Hydroxylation`, `Hydrolysis`, `Binding`, `Transcription`, `Transport`, `Degradation`, `Exchange`, `Positive_regulation`, `Negative_regulation`, `Unresolved` | _Catch-all for simple and recursive events_
+`Regulation` | `Positive_regulation`, `Negative_regulation`, `Unresolved`
+`Family` | `Unresolved` | _TODO: add this guy_
+`Unresolved` | n/a | Unresolved is a hyponym of everything and a hypernym of nothing.
 
 
 # Writing rules
@@ -23,7 +24,8 @@ When a rule takes multiple labels, the convention is order them in decreasing sp
 `Protein` (from `Uniprot`, for example) | `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
 `Phosphorylation` | `Phosphorylation`, `Event`
 `Hydroxylation` | `Hydroxylation`, `Event`
-
+`Unresolved protein` | `Unresolved`, `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
+`Unresolved positive regulation` | `Unresolved`, `Binding`, `Positive_regulation`, `Regulation`, `Event`
 
 # `.tsv` kb => rules
 
