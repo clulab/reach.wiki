@@ -24,8 +24,8 @@ When a rule takes multiple labels, the convention is order them in decreasing sp
 `Protein` (from `Uniprot`, for example) | `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
 `Phosphorylation` | `Phosphorylation`, `Event`
 `Hydroxylation` | `Hydroxylation`, `Event`
-`Unresolved protein` | `Unresolved`, `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
-`Unresolved positive regulation` | `Unresolved`, `Binding`, `Positive_regulation`, `Regulation`, `Event`
+`Unresolved` protein | `Unresolved`, `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
+`Unresolved` positive regulation | `Unresolved`, `Binding`, `Positive_regulation`, `Regulation`, `Event`
 
 # `.tsv` kb => rules
 
