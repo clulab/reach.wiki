@@ -42,9 +42,9 @@ I want to write a rule for a ... | Labels you should use
 `Exchange` | `Exchange`, `Event`
 `Positive_regulation` | `Positive_regulation`, `Event`
 `Negative_regulation` | `Negative_regulation`, `Event`
-`Unresolved` | `Unresolved`, `Event`
+`Unresolved` event | `Unresolved`, `Event`
 `Unresolved` protein | `Unresolved`, `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
-`Unresolved` positive regulation | `Unresolved`, `Binding`, `Positive_regulation`, `Regulation`, `Event`
+`Unresolved` positive regulation | `Unresolved`, `Positive_regulation`, `Regulation`, `Event`
 
 # `.tsv` kb => rules
 
