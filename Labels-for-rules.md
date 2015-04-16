@@ -3,27 +3,46 @@
 ----------------------------------|---------------------------------------|-----------------------------
 `BioChemicalEntity` | `MacroMolecule`, `Gene_or_gene_product`, `Protein`, `Protein_with_site`, `Complex`, `Simple_chemical`, `Unresolved`
 `MacroMolecule` |  `Gene_or_gene_product`, `Protein`, `Complex`, `Unresolved`
-`Simple_chemical` | `Unresolved`
-`Protein` | `Unresolved`
-`Gene_or_gene_product` | `Unresolved`
-`Site` | `Unresolved`
-`Cellular_component` | `Unresolved` | 
+`Simple_chemical` | `Unresolved` | _KB id can be included if known_
+`Protein` | `Unresolved` |  _KB id can be included if known_
+`Gene_or_gene_product` | `Unresolved` | _KB id can be included if known_
+`Site` | `Unresolved` | _KB id can be included if known_
+`Cellular_component` | `Unresolved` | _KB id can be included if known_
 `Event` | `Phosphorylation`, `Ubiquitination`, `Hydroxylation`, `Hydrolysis`, `Binding`, `Transcription`, `Transport`, `Degradation`, `Exchange`, `Positive_regulation`, `Negative_regulation`, `Unresolved` | _Catch-all for simple and recursive events_
 `Regulation` | `Positive_regulation`, `Negative_regulation`, `Unresolved`
-`Family` | `Unresolved` | _TODO: add this guy_
-`Unresolved` | n/a | Unresolved is a hyponym of everything and a hypernym of nothing.
+`Family` | `Unresolved` |  _KB id can be included if known_
+`Unresolved` | n/a | `Unresolved` _is a hyponym of everything and a hypernym of nothing._
 
 
 # Writing rules
 
-When a rule takes multiple labels, the convention is order them in decreasing specificity.  We currently use the first label in the sequence to populate the `label` field of the `Mention`.
+## Rules with multiple labels
+* The convention is order them in decreasing specificity.  
+* We currently use the first label in the sequence to populate the `label` field of the `Mention`.
 
- I want to write a rule for a ... | Labels you should use                   
+
+I want to write a rule for a ... | Labels you should use                   
 ----------------------------------|---------------------------------------
 `Simple_chemical` | `Simple_chemical`, `BioChemicalEntity`
-`Protein` (from `Uniprot`, for example) | `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
+`Protein` (from `Uniprot`, for example) | `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`, `MacroMolecule`
+`Gene_or_gene_product` | `Gene_or_gene_product`, `BioChemicalEntity `, `MacroMolecule`
+`Protein_with_site` | `Protein_with_site`, `BioChemicalEntity`, `MacroMolecule`
+`Complex` | `Complex`, `BioChemicalEntity `, `MacroMolecule`
+`Simple_chemical` | `Simple_chemical`, `BioChemicalEntity `
+`MacroMolecule` | `MacroMolecule`
+`BioChemicalEntity` | `BioChemicalEntity` 
 `Phosphorylation` | `Phosphorylation`, `Event`
 `Hydroxylation` | `Hydroxylation`, `Event`
+`Ubiquitination` | `Ubiquitination`, `Event`
+`Hydrolysis` | `Hydrolysis`, `Event`
+`Binding` | `Binding`, `Event`
+`Transcription` | `Transcription` , `Event`
+`Transport` | `Transport` , `Event`
+`Degradation` | `Degradation` , `Event`
+`Exchange` | `Exchange`, `Event`
+`Positive_regulation` | `Positive_regulation`, `Event`
+`Negative_regulation` | `Negative_regulation`, `Event`
+`Unresolved` | `Unresolved`, `Event`
 `Unresolved` protein | `Unresolved`, `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
 `Unresolved` positive regulation | `Unresolved`, `Binding`, `Positive_regulation`, `Regulation`, `Event`
 
