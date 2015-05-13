@@ -4,7 +4,6 @@
 `BioChemicalEntity` | `MacroMolecule`, `Gene_or_gene_product`, `Protein`, `Protein_with_site`, `Complex`, `Simple_chemical`, `Unresolved`
 `MacroMolecule` |  `Gene_or_gene_product`, `Protein`, `Complex`, `Unresolved`
 `Simple_chemical` | `Unresolved` | _KB id can be included if known_
-`Protein` | `Unresolved` |  _KB id can be included if known_
 `Gene_or_gene_product` | `Unresolved` | _KB id can be included if known_
 `Site` | `Unresolved` | _KB id can be included if known_
 `Cellular_component` | `Unresolved` | _KB id can be included if known_
@@ -24,7 +23,6 @@
 I want to write a rule for a ... | Labels you should use                   
 ----------------------------------|---------------------------------------
 `Simple_chemical` | `Simple_chemical`, `BioChemicalEntity`
-`Protein` (from `Uniprot`, for example) | `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`, `MacroMolecule`
 `Gene_or_gene_product` | `Gene_or_gene_product`, `BioChemicalEntity `, `MacroMolecule`
 `Protein_with_site` | `Protein_with_site`, `BioChemicalEntity`, `MacroMolecule`
 `Complex` | `Complex`, `BioChemicalEntity `, `MacroMolecule`
