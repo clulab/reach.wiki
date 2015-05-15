@@ -11,7 +11,6 @@
 `SimpleEvent` | `Phosphorylation`, `Ubiquitination`, `Hydroxylation`, `Hydrolysis`, `Binding`, `Transcription`, `Transport`, `Degradation`, `Exchange` | _Catch-all for simple events_
 `ComplexEvent` | `Positive_regulation`, `Negative_regulation` | _Catch-all for recursive events_
 `ActivationEvent` | `Positive_activation`, `Negative_activation` | _Catch-all for high-level activation events_
-`Regulation` | `Positive_regulation`, `Negative_regulation`, `Unresolved`
 `Family` | `Unresolved` |  _KB id can be included if known_
 `Unresolved` | n/a | `Unresolved` _is a hyponym of everything and a hypernym of nothing._
 
@@ -32,17 +31,19 @@ I want to write a rule for a ... | Labels you should use
 `Simple_chemical` | `Simple_chemical`, `BioChemicalEntity `
 `MacroMolecule` | `MacroMolecule`
 `BioChemicalEntity` | `BioChemicalEntity` 
-`Phosphorylation` | `Phosphorylation`, `Event`
-`Hydroxylation` | `Hydroxylation`, `Event`
-`Ubiquitination` | `Ubiquitination`, `Event`
-`Hydrolysis` | `Hydrolysis`, `Event`
-`Binding` | `Binding`, `Event`
-`Transcription` | `Transcription` , `Event`
-`Transport` | `Transport` , `Event`
-`Degradation` | `Degradation` , `Event`
-`Exchange` | `Exchange`, `Event`
-`Positive_regulation` | `Positive_regulation`, `Event`
-`Negative_regulation` | `Negative_regulation`, `Event`
+`Phosphorylation` | `Phosphorylation`, `SimpleEvent`, `Event`
+`Hydroxylation` | `Hydroxylation`, `SimpleEvent`, `Event`
+`Ubiquitination` | `Ubiquitination`, `SimpleEvent`, `Event`
+`Hydrolysis` | `Hydrolysis`, `SimpleEvent`, `Event`
+`Binding` | `Binding`, `SimpleEvent`, `Event`
+`Transcription` | `Transcription` , `SimpleEvent`, `Event`
+`Transport` | `Transport` , `SimpleEvent`, `Event`
+`Degradation` | `Degradation` , `SimpleEvent`, `Event`
+`Exchange` | `Exchange`, `SimpleEvent`, `Event`
+`Positive_regulation` | `Positive_regulation`, `ComplexEvent`, `Event`
+`Negative_regulation` | `Negative_regulation`, `ComplexEvent`, `Event`
+`Positive_activation` | `Positive_activation`, `ActivationEvent`, `Event`
+`Negative_activation` | `Negative_activation`, `ActivationEvent`, `Event`
 `Unresolved` event | `Unresolved`, `Event`
 `Unresolved` protein | `Unresolved`, `Protein`, `Gene_or_gene_product`, `BioChemicalEntity`
 `Unresolved` positive regulation | `Unresolved`, `Positive_regulation`, `Regulation`, `Event`
