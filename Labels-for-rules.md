@@ -7,7 +7,10 @@
 `Gene_or_gene_product` | `Unresolved` | _KB id can be included if known_
 `Site` | `Unresolved` | _KB id can be included if known_
 `Cellular_component` | `Unresolved` | _KB id can be included if known_
-`Event` | `Phosphorylation`, `Ubiquitination`, `Hydroxylation`, `Hydrolysis`, `Binding`, `Transcription`, `Transport`, `Degradation`, `Exchange`, `Positive_regulation`, `Negative_regulation`, `Unresolved` | _Catch-all for simple and recursive events_
+`Event` | `Phosphorylation`, `Ubiquitination`, `Hydroxylation`, `Hydrolysis`, `Binding`, `Transcription`, `Transport`, `Degradation`, `Exchange`, `Positive_regulation`, `Negative_regulation`, `Positive_activation`, `Negative_activation`, `Unresolved` | _Catch-all for simple and recursive events_
+`SimpleEvent` | `Phosphorylation`, `Ubiquitination`, `Hydroxylation`, `Hydrolysis`, `Binding`, `Transcription`, `Transport`, `Degradation`, `Exchange` | _Catch-all for simple events_
+`ComplexEvent` | `Positive_regulation`, `Negative_regulation` | _Catch-all for recursive events_
+`ActivationEvent` | `Positive_activation`, `Negative_activation` | _Catch-all for high-level activation events_
 `Regulation` | `Positive_regulation`, `Negative_regulation`, `Unresolved`
 `Family` | `Unresolved` |  _KB id can be included if known_
 `Unresolved` | n/a | `Unresolved` _is a hyponym of everything and a hypernym of nothing._
