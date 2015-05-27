@@ -1,5 +1,5 @@
 ## Adding new entities to the `kb`
-Entities (and their synonyms) should be added to one of four corresponding [`model.tsv`](https://github.com/sistanlp/reach/tree/master/src/main/resources/edu/arizona/sista/odin/domains/bigmechanism/summer2015/kb) files:  
+Entities (and their synonyms) should be added to one of four corresponding [`manual.tsv`](https://github.com/sistanlp/reach/tree/master/src/main/resources/edu/arizona/sista/odin/domains/bigmechanism/summer2015/kb) files:  
 1. `manual-simple_chemical.tsv`  
 2. `manual-gene_or_gene_product.tsv`  
 3. `manual-family.tsv`  
