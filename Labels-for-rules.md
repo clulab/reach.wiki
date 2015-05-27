@@ -1,7 +1,7 @@
 # A quick look at our current "ontology"
  Label | Hyponyms | Notes                 
 ----------------------------------|---------------------------------------|-----------------------------
-`BioChemicalEntity` | `MacroMolecule`, `Gene_or_gene_product`, `Protein`, `Protein_with_site`, `Complex`, `Simple_chemical`, `Unresolved`
+`BioChemicalEntity` | `MacroMolecule`, `Gene_or_gene_product`, `Protein`, `Complex`, `Simple_chemical`, `Unresolved`
 `MacroMolecule` |  `Gene_or_gene_product`, `Protein`, `Complex`, `Unresolved`
 `Simple_chemical` | `Unresolved` | _KB id can be included if known_
 `Gene_or_gene_product` | `Unresolved` | _KB id can be included if known_
