@@ -1,9 +1,9 @@
 ## Adding new entities to the `kb`
 Entities (and their synonyms) should be added to one of four corresponding [`model.tsv`](https://github.com/sistanlp/reach/tree/master/src/main/resources/edu/arizona/sista/odin/domains/bigmechanism/summer2015/kb) files:  
-1. `model-simple_chemical.tsv`  
-2. `model-gene_or_gene_product.tsv`  
-3. `model-family.tsv`  
-4. `model-cellular_component.tsv`    
+1. `manual-simple_chemical.tsv`  
+2. `manual-gene_or_gene_product.tsv`  
+3. `manual-family.tsv`  
+4. `manual-cellular_component.tsv`    
 
 Each synonym should be on its own line.  ID should be unique to the entity, _but shared by its synonyms (if present)._
 
@@ -12,10 +12,10 @@ Each synonym should be on its own line.  ID should be unique to the entity, _but
 
 |__Model file__ | __ID convention__ |
 |:-------------|:-------------|
-|`model-simple_chemical.tsv`  | `UA-KB-SC-00001`|
-|`model-gene_or_gene_product.tsv`  | `UA-KB-GGP-00001`|
-|`model-family.tsv`  | `UA-KB-FAM-00001`|
-|`model-cellular_component.tsv` | `UA-KB-CC-00001`|
+|`manual-simple_chemical.tsv`  | `UA-KB-SC-00001`|
+|`manual-gene_or_gene_product.tsv`  | `UA-KB-GGP-00001`|
+|`manual-family.tsv`  | `UA-KB-FAM-00001`|
+|`manual-cellular_component.tsv` | `UA-KB-CC-00001`|
     
 
 ## Updating the BioNER KB files
