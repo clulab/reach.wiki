@@ -7,7 +7,7 @@ Entities (and their synonyms) should be added to one of four corresponding [`man
 
 Each synonym should be on its own line.  ID should be unique to the entity, _but shared by its synonyms (if present)._
 
-IMPORTANT: IntelliJ inserts spaces rather than a true \t character. Remember to copy a \t character from a previous line when updating the tsv files.
+IMPORTANT: IntelliJ inserts spaces rather than a true `\t` character. Remember to copy a `\t` character from a previous line when updating the tsv files.
 
 ## ID Convention
 
