@@ -1,5 +1,9 @@
+* Chunks!
+* Head word (from `Mention`)
+* `GraphPattern` => `DependencyPattern`, ~`SRLPattern`
+* How to handle Universal Dependencies?  
 * trigger constraints (must have path/must not have path) (proposed keywords: with/without, assert, constraint)
-* lookarounds in DependencyPath (to add constraints to arguments)
+* ~~lookarounds in DependencyPath (to add constraints to arguments)~~
 * composable actions
 * multi-sentence mentions
 * add unit (word, lemma, etc)
