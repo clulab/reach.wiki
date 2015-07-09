@@ -1,3 +1,5 @@
+* OdinException
+* specify label on named capture `(?<name:label>...)`
 * Chunks!
 * Head word (from `Mention`)
 * `GraphPattern` => `DependencyPattern`, ~`SRLPattern`
@@ -6,7 +8,7 @@
 * ~~lookarounds in DependencyPath (to add constraints to arguments)~~
 * composable actions
 * multi-sentence mentions
-* add unit (word, lemma, etc)
+* ~~add unit (word, lemma, etc)~~
 * actions with priority
 * EngineAdmin EngineConfig yaml
 * add finalAction to engine
