@@ -18,11 +18,10 @@ pattern: |
     [hyper="dog"] # should match Boxer, Chihuahua, etc.
 ```
 
-## adding a `unit` field
+## add matcher to rewrite annotations
 ```
-name: "tag-pattern"
-unit: "tag"
+name: "fix-tag"
 type: "token"
 pattern: |
-   /^N/ /^V/ "DT"? /^N/ # rather than `word` being the default unit, here we assume it to be `tag`
+   ???
 ```
