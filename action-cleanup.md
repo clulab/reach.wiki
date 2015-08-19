@@ -63,6 +63,8 @@ Actions:
 - default
   - converts mentions to biomentions
 - mkUbiquitination
+  - filters mentions with argument that contains text "ubiq"
+  - converts mentions to BioMentions
 - mkActivation
 - mkRegulation
 - mkBinding
