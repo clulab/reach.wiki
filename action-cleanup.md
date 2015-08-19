@@ -1,0 +1,70 @@
+# current actions
+
+## EntityEngine
+
+Actions:
+- default
+  - converts mentions to biomentions
+
+- mkEntities
+  - gets RelationMentions and decomposes the arguments into Seq[TextBoundMention]
+  - converts results to BioMentions
+  - deletes any other kind of mention
+
+- mkNERMentions
+  - filters out mentions that overlap any preexisting Mention
+  - converts results to BioMentions
+
+## ModificationEngine
+
+Actions:
+- default
+  - converts mentions to biomentions
+
+- mkEntities
+  - gets RelationMentions and decomposes the arguments into Seq[TextBoundMention]
+  - converts results to BioMentions
+  - deletes any other kind of mention
+
+- mkModTrigger
+  - takes a mention with args (relation or event) and replaces it with its first arg named "mod" as a TextBoundMention
+  - converts results to BioMention
+  - NOTE this can be simplified by using Rules with lookarounds (i.e. modification_trigger_1 can use nested lookaheads)
+
+- mkModification
+  - partial function; only gets RelationMentions with label PTM or Mutant
+  - if PTM:
+    - converts first relation("entity") into BioMention
+    - retrieves optional first relation("site")
+    - retrieves first relation("mod")
+    - assigns label from mod
+    - if label is not unknown then add PTM modification to entity
+    - outputs entity
+  - if Mutant:
+    - converts first relation("mutated") into BioMention
+    - retrieves first relation("evidence")
+    - add Mutation modification to mutated
+    - outputs mutated
+
+- storeEventSite
+  - gets mention with arguments
+  - retrieves first entity from mention and converts to BioMention
+  - retrieves first site from mention
+  - finds token interval from (entity, site)
+  - finds all sites withing interval that are already in the state
+  - attaches found sites as EventSite modifications to entity
+  - NOTE original site is included in found sites
+
+- storeMutants
+  - gets mention with arguments
+  - retrieves first entity from mention and converts to BioMention
+  - retrieves first mutant from mention
+  - finds token interval from (entity, mutant)
+  - finds all mutants withing interval that are already in the state
+  - attaches found sites as Mutant modifications to entity
+  - NOTE original mutant is included in found mutants
+
+
+## EventEngine
+
+
