@@ -77,6 +77,11 @@ Functions:
   - else return all mentions
 - switchLabel
 - removeDummy
+  - get a BioMention
+  - if it is a BioEventMention:
+    - if it has argument(dummy) return event copy without dummy
+    - else return event
+  - else return mention
 - hasDistinctControllerControlled
 - convertEventToEntity
   - gets a BioEventMention
