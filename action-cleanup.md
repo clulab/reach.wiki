@@ -69,6 +69,8 @@ Actions:
 
 Actions:
 - default
+  - converts mentions to biomentions
+
 - mkUbiquitination
 - mkActivation
 - mkRegulation
