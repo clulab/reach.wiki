@@ -68,3 +68,34 @@ Actions:
 - mkActivation
 - mkRegulation
 - mkBinding
+
+Functions:
+- preferSimpleEventControllers
+  - gets mentions with arguments or it breaks
+  - if any mention has a SimpleEvent controller:
+    - return only mentions with SimpleEvent Controllers
+  - else return all mentions
+- switchLabel
+- removeDummy
+- hasDistinctControllerControlled
+- convertEventToEntity
+  - gets a BioEventMention
+  - returns an Option[BioMention]
+  - if event is not SimpleEvent return None
+  - if event is Binding:
+    - return BioRelationMention by dropping trigger and changing label to Complex
+  - else:
+    - retrieve event(theme)
+    - retrieve event(site) if it exists
+    - copy theme to new BioTextBoundMention (copy not convert)
+    - get modification label from event.trigger
+    - attach PTM modification to BioTextBoundMention
+- countSemanticNegatives
+  - gathers tokens that are considered negative
+  - gets set of token ids that should be excluded from consideration
+  - gets a trigger and an arg as Mentions
+  - finds shortest path between some token in trigger and some token in arg
+  - collects token ids from shortest path that match semantic negative pattern
+- flipLabel
+  - gets a string that starts with "Positive" or "Negative"
+  - returns label with flipped polarity
