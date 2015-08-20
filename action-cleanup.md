@@ -76,6 +76,12 @@ Functions:
     - return only mentions with SimpleEvent Controllers
   - else return all mentions
 - switchLabel
+  - if not BioEventMention return mention
+  - make `excluded` token set with all tokens in trigger and arguments
+  - use `countSemanticNegatives` to collect negative tokens for all trigger-argument pairs
+  - if negative.size is odd:
+    - use `flipLabel` to flip the main event label
+    - return new BioEventMention with flipped label
 - removeDummy
   - get a BioMention
   - if it is a BioEventMention:
