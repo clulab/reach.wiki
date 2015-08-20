@@ -79,6 +79,18 @@ Actions:
     - else return new regulation event by replacing controller event with controller entity
   - if controller is not SimpleEvent or regulation is not BioEventMention return regulation event unmodified
 - mkActivation
+  - Prefer Activations with SimpleEvents as the controller by using `preferSimpleEventControllers`
+  - flip mention label if needed
+  - remove dummy arg if needed
+  - retrieve ComplexEvents that overlap this activation (NOTE: safer to retrieve "Regulations")
+  - if this activation overlaps any Regulation, filter it out
+  - if not `hasDistinctControllerControlled` filter activation out
+  - if activation has no controller, return activation unmodified
+  - if activation has entity controller, return activation unmodified
+  - if activation has event controller:
+    - convert controller event to entity using `convertEventToEntity`
+    - if converted controller is undefined return activation event unmodified
+    - else return new activation event by replacing controller event with controller entity
 
 Functions:
 - preferSimpleEventControllers
