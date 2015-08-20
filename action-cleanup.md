@@ -168,3 +168,17 @@ Functions:
     - if all grounded mentions have same id return true
     - else return false
   - else return false
+
+globalAction (applied in this order):
+  - siteSniffer  (these seems to hurt us, we forget to which entity each site belongs)
+    - Propagate any Sites in the Modifications of any argument of a SimpleEvent to the event "Site" argument, and remove them from each argument
+    - if mention is not SimpleEvent return it unmodified
+    - collect into `additionalSites` all EventSite.site modification from each arguments and remove them from each argument
+    - `allSites` = `additionalSites` + mention("site")
+    - if no sites return return mention unmodified
+    - else:
+      - remove "site" from mention arguments
+      - create a copy of mention for each site in `allSites`
+  - detectNegations
+  - detectHypotheses
+  - splitSimpleEvents
