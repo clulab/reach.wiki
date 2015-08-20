@@ -65,9 +65,20 @@ Actions:
 - mkUbiquitination
   - filters mentions with argument that contains text "ubiq"
   - converts mentions to BioMentions
-- mkActivation
-- mkRegulation
 - mkBinding
+- mkRegulation
+  - sort mentions so that mentions with a controller event appear first
+    - this is done so that when overlapping mentions are found, the ones with event controllers are preferred
+  - flip mention label if needed
+  - remove dummy arg if needed
+  - get controller if available (controlled is required but controller is optional)
+  - if controller is BioChemicalEntity return regulation event unmodified
+  - if controller is SimpleEvent and regulation is BioEventMention:
+    - convert controller event to entity using `convertEventToEntity`
+    - if converted controller is undefined return regulation event unmodified
+    - else return new regulation event by replacing controller event with controller entity
+  - if controller is not SimpleEvent or regulation is not BioEventMention return regulation event unmodified
+- mkActivation
 
 Functions:
 - preferSimpleEventControllers
