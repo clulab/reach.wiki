@@ -65,7 +65,6 @@ Actions:
 - mkUbiquitination
   - filters mentions with argument that contains text "ubiq"
   - converts mentions to BioMentions
-- mkBinding
 - mkRegulation
   - sort mentions so that mentions with a controller event appear first
     - this is done so that when overlapping mentions are found, the ones with event controllers are preferred
@@ -91,6 +90,30 @@ Actions:
     - convert controller event to entity using `convertEventToEntity`
     - if converted controller is undefined return activation event unmodified
     - else return new activation event by replacing controller event with controller entity
+- mkBinding
+  - if mention is EventMention:
+    - retrieve all `theme1` and `theme2` args from mention
+    - if we only have one theme and it is not Unresolved, filter out binding mention
+    - if a theme is Unresolved, return exact copy of binding mention
+    - if `theme1` is empty or `theme2` is empty:
+      - concatenate themes into `mergedThemes` (Note: should call distinct)
+      - if only two themes and they have different ids (according to `sameEntityID`) and one theme contains text "ubiquitin":
+        - discard ubiquitin theme
+        - return new Ubiquitination event with theme=<remaining theme>
+      - else:
+        - get all combinations of 2 themes from `mergedThemes`
+        - filter out pairs where `sameEntityID` returns true
+        - if either member of the pair contains text "ubiquitin":
+          - return new Ubiquitination event with theme=<remaining theme>
+        - else:
+          - return binarized Binding event
+    - else: (if we have both `theme1` and `theme2`)
+      - for each (`theme1`, `theme2`) pair
+      - filter pair if `sameEntityID` returns true
+      - if either member of the pair contains text "ubiquitin":
+          - return new Ubiquitination event with theme=<remaining theme>
+        - else:
+          - return binarized Binding event
 
 Functions:
 - preferSimpleEventControllers
@@ -138,3 +161,10 @@ Functions:
 - flipLabel
   - gets a string that starts with "Positive" or "Negative"
   - returns label with flipped polarity
+- sameEntityID
+  - gets a list of mentions
+  - if there are grounded mentions:
+    - ignore ungrounded mentions
+    - if all grounded mentions have same id return true
+    - else return false
+  - else return false
