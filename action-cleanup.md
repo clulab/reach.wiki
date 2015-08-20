@@ -89,6 +89,11 @@ Functions:
     - else return event
   - else return mention
 - hasDistinctControllerControlled
+  - gets a Mention
+  - if mention does not have a controller, a controlled or both, return true
+  - `distinctArgs` = <check if controller and controlled are different mention>
+  - `distinctGrounding` = <if they are both grounded check that they are different, else true>
+  - if `distinctArgs` and `distinctGrounding` return true, else false
 - convertEventToEntity
   - gets a BioEventMention
   - returns an Option[BioMention]
