@@ -99,19 +99,19 @@ Actions:
       - concatenate themes into `mergedThemes` (Note: should call distinct)
       - if only two themes and they have different ids (according to `sameEntityID`) and one theme contains text "ubiquitin":
         - discard ubiquitin theme
-        - return new Ubiquitination event with theme=<remaining theme>
+        - return new Ubiquitination event with theme=remaining theme
       - else:
         - get all combinations of 2 themes from `mergedThemes`
         - filter out pairs where `sameEntityID` returns true
         - if either member of the pair contains text "ubiquitin":
-          - return new Ubiquitination event with theme=<remaining theme>
+          - return new Ubiquitination event with theme=remaining theme
         - else:
           - return binarized Binding event
     - else: (if we have both `theme1` and `theme2`)
       - for each (`theme1`, `theme2`) pair
       - filter pair if `sameEntityID` returns true
       - if either member of the pair contains text "ubiquitin":
-          - return new Ubiquitination event with theme=<remaining theme>
+          - return new Ubiquitination event with theme=remaining theme
         - else:
           - return binarized Binding event
 
@@ -137,8 +137,8 @@ Functions:
 - hasDistinctControllerControlled
   - gets a Mention
   - if mention does not have a controller, a controlled or both, return true
-  - `distinctArgs` = <check if controller and controlled are different mention>
-  - `distinctGrounding` = <if they are both grounded check that they are different, else true>
+  - `distinctArgs` = check if controller and controlled are different mention
+  - `distinctGrounding` = if they are both grounded check that they are different, else true
   - if `distinctArgs` and `distinctGrounding` return true, else false
 - convertEventToEntity
   - gets a BioEventMention
