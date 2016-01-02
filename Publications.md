@@ -1,2 +1,7 @@
 # Reach Publications
 
+* Marco A. Valenzuela-Escárcega, Gustave Hahn-Powell, and Mihai Surdeanu. Description of the Odin Event Extraction Framework and Rule Language. [arXiv:1509.07513](http://arxiv.org/abs/1509.07513), 2015.
+
+* Marco A. Valenzuela-Escárcega, Gustave Hahn-Powell, Thomas Hicks, and Mihai Surdeanu. A Domain-independent Rule-based Framework for Event Extraction. In Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing of the Asian Federation of Natural Language Processing: Software Demonstrations (ACL-IJCNLP), 2015. [[pdf]](http://clulab.cs.arizona.edu/papers/acl2015.pdf) [[bib]](http://clulab.cs.arizona.edu/papers/acl2015.bib) [[code on GitHub]](https://github.com/sistanlp/processors)
+
+* Mihai Surdeanu, Thomas Hicks, and Marco A. Valenzuela-Escárcega. Two Practical Rhetorical Structure Theory Parsers. Proceedings of the Conference of the North American Chapter of the Association for Computational Linguistics - Human Language Technologies: Software Demonstrations (NAACL HLT), 2015. [[pdf]](http://clulab.cs.arizona.edu/papers/naacl2015-discourse.pdf) [[bib]](http://clulab.cs.arizona.edu/papers/naacl2015-discourse.bib) [[code on GitHub]](https://github.com/sistanlp/processors)
