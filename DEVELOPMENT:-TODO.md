@@ -1,6 +1,6 @@
 * OdinException
 * specify label on named capture `(?<name:label>...)`
-* Chunks!
+* ~~Chunks!~~
 * Head word (from `Mention`)
 * `GraphPattern` => `DependencyPattern`, ~`SRLPattern`
 * How to handle Universal Dependencies?  
