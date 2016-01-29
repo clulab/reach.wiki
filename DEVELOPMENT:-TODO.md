@@ -1,3 +1,4 @@
+## TODOs
 * OdinException
 * specify label on named capture `(?<name:label>...)`
 * [x] Chunks!
@@ -12,6 +13,9 @@
 * actions with priority
 * EngineAdmin EngineConfig yaml
 * add finalAction to engine
+
+## To be added to the `odin` manual
+
 
 ## actions wish-list
 
