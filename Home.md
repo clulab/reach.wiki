@@ -6,7 +6,7 @@ Welcome to the reach wiki!
 
 ## Rule writing
 - [Common rule variants](https://github.com/clulab/reach/wiki/DEVELOPMENT:-Common-Rule-Variants)
-  - In Reach, these variants handled through the use of [rule templates](https://github.com/clulab/reach/tree/master/src/main/resources/edu/arizona/sista/reach/biogrammar/events) shared across `Event` types
+  - In Reach, these variants are handled through the use of [rule templates](https://github.com/clulab/reach/tree/master/src/main/resources/edu/arizona/sista/reach/biogrammar/events) shared across `Event` types
 
 ## How-tos
 - [Serializing mentions](https://github.com/clulab/reach/wiki/Results-serialization)
