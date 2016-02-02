@@ -5,7 +5,7 @@ Welcome to the reach wiki!
 - [Description of current actions](https://github.com/clulab/reach/wiki/DEVELOPMENT:-action-cleanup)
 
 ## Rule writing
-- [the Odin manual](http://arxiv.org/pdf/1509.07513.pdf)
+- [The Odin manual](http://arxiv.org/pdf/1509.07513.pdf)
 - [Common rule variants](https://github.com/clulab/reach/wiki/DEVELOPMENT:-Common-Rule-Variants)
   - In Reach, these variants are handled through the use of [rule templates](https://github.com/clulab/reach/tree/master/src/main/resources/edu/arizona/sista/reach/biogrammar/events) shared across `Event` types
 
@@ -19,6 +19,6 @@ Welcome to the reach wiki!
 - [List of publications associated with the project](https://github.com/clulab/reach/wiki/Publications)
 
 ## TODOs
-- [the big list of tasks](https://github.com/clulab/reach/wiki/DEVELOPMENT:-TODO)
-- [issues](https://github.com/clulab/reach/issues)
+- [The big list of outstanding tasks (mixed priorities)](https://github.com/clulab/reach/wiki/DEVELOPMENT:-TODO)
+- [Unresolved issues](https://github.com/clulab/reach/issues)
 - [Ideas for additions to Odin](https://github.com/clulab/reach/wiki/DEVELOPMENT:-Odin-features-(ideas))
