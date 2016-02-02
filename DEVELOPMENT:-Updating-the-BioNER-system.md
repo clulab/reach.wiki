@@ -24,7 +24,7 @@ Updating the BioNER KB currently involves changes to both `reach` and `processor
 ##### run `NERInputWriter` from your `reach` directory (assuming `processors` is under `~/github`):
 
 ```
-sbt "run-main edu.arizona.sista.bionlp.reach.preprocessing.NERInputWriter ~/github/processors/models/src/main/resources/edu/arizona/sista/processors/bionlp/ner"
+sbt "run-main edu.arizona.sista.bionlp.reach.ner.NERInputWriter ~/github/processors/models/src/main/resources/edu/arizona/sista/processors/bionlp/ner"
 ```
 
 ##### commit the changes to `processors` and `publish-local`
