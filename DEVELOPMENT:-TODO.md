@@ -69,7 +69,7 @@ the triggers, so it would still be an improvement.
 
 
 
-
+## Other stuff
 ### Bindings
 Shouldn't binding rules attempt to identify the result of a binding?  Perhaps we could scaffold using binding event mentions as triggers (i.e. `Protein_with_site` approach)?
 
