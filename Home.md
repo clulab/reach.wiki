@@ -11,7 +11,6 @@ Welcome to the reach wiki!
 
 ## How-tos
 - [Serializing mentions](https://github.com/clulab/reach/wiki/Results-serialization)
-- [Updating the NER trie](https://github.com/clulab/reach/wiki/DEVELOPMENT:-Updating-the-BioNER-system)
 - [Partial reference for the visualizer](https://github.com/clulab/reach/wiki/Visualizer:-Entities-and-Events)
 
 ## Resources
