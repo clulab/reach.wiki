@@ -2,7 +2,7 @@ Welcome to the reach wiki!
 
 # Contents
 ## System design
-- [Description of current actions](https://github.com/clulab/reach/wiki/DEVELOPMENT:-action-cleanup)
+- [Description of current actions](https://github.com/clulab/reach/wiki/Action-description)
 
 ## Rule writing
 - [The Odin manual](http://arxiv.org/pdf/1509.07513.pdf)
