@@ -15,3 +15,4 @@ The following Reach documents and datasets are available for download:
 * [Reach output on the Open Access subset of PubMed] (https://www.dropbox.com/s/k5tzk99f95baxmr/pmc-oa-291k-IndexCards_160114.tgz?dl=0). In IndexCard format. Generated from 291.7K papers in Jan 2016. [206 MB].
 * [Reach output on the 13K papers used in the FRIES use-case evaluation of December 2015](https://www.dropbox.com/sh/wocfho8n5lkot0i/AABwarhbPZ88nYHoaecSap6oa?dl=0). In FRIES format. Generated on March 14, 2016. [568 MB]
 * [Reach output on 16.6K RAS-related papers](https://www.dropbox.com/s/mmks9xs0w4rjkcx/16K-fries_160331.tgz?dl=0). In FRIES format. Generated on March 31, 2016. [677 MB]
+* [Reach output on the Open Access subset of PubMed] (https://www.dropbox.com/sh/aq0u4jmxhf3h8ks/AABk6rkJIewBDec_j3Pu0Xnxa?dl=0). In FRIES format. Generated from 370.8K papers in September 2016. [6 files 12G total].
