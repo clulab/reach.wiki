@@ -1,6 +1,10 @@
 Welcome to the reach wiki!
 
 # Contents
+
+## Running `ReachCLI`
+- [Instructions on how to run our system on one or more papers](https://github.com/clulab/reach/wiki/running-reachcli)
+
 ## System design
 - [Description of current actions](https://github.com/clulab/reach/wiki/Action-description)
 
