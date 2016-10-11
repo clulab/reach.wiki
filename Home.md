@@ -7,6 +7,9 @@ Welcome to the reach wiki!
 - [Serializing mentions](https://github.com/clulab/reach/wiki/Results-serialization)
 - [Partial reference for the visualizer](https://github.com/clulab/reach/wiki/Visualizer:-Entities-and-Events)
 
+## Frequently Asked Questions
+- [Find answers to some Frequently Asked Questions](https://github.com/clulab/reach/wiki/FAQ)
+
 ## System design
 - [Description of current actions](https://github.com/clulab/reach/wiki/Action-description)
 
