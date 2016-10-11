@@ -3,7 +3,7 @@ Welcome to the reach wiki!
 # Contents
 
 ## How-tos
-- [Instructions on how to run our system on one or more papers](https://github.com/clulab/reach/wiki/running-reachcli)
+- [Instructions on how to run our system on one or more papers](https://github.com/clulab/reach/wiki/Running-REACH)
 - [Serializing mentions](https://github.com/clulab/reach/wiki/Results-serialization)
 - [Partial reference for the visualizer](https://github.com/clulab/reach/wiki/Visualizer:-Entities-and-Events)
 
