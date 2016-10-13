@@ -1,6 +1,6 @@
 # Input formats
 
-`Reach` can read papers in `.nxml`, `.txt`, or `.tsv` format.
+Currently, `Reach` can read papers formatted as `.nxml`, `.txt`, or `.tsv`.
 
 ## `.nxml` files
 
