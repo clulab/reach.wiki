@@ -24,7 +24,7 @@ wget https://gist.githubusercontent.com/myedibleenso/fb1f858a5664e12ff0448f4468b
 
 The first three columns of the `.tsv` files should be 1) the paper's name, 2) the name of the section, and 3) the text for that section. 
 
-**NOTE: Include a header each `.tsv` file.  By default, the system will drop the first row of the file when reading, since it expects this to be the header.** 
+**NOTE: Include a header in each `.tsv` file.  By default, the system will drop the first row of the file when reading, since it expects this to be the header.** 
 
 ## `.txt` files
 
