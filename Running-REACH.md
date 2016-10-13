@@ -1,24 +1,14 @@
 ## Step 1: Prepare your input and output directories
 
-Let's create a directory for our input.  Input can be an `nxml` file, raw text (i.e., a file with the `.txt` extension), or a `.tsv` file in our custom format.
+Create a directory for the documents to be read by Reach:
 
 ```bash
 mkdir -p path/to/my/input/directory
 ```
 
-## Step 2: Retrieve papers 
+Move the papers you wish Reach to process to this directory, but please ensure that they are in one of our supported formats. [Details details on these formats, including instructions on how to retrieve papers formatted as `.nxml` from open access, can be found here](https://github.com/clulab/reach/wiki/Supported-Input-Formats).
 
-Let's retrieve the `nxml` for PMC1234 and PMC1235.  We'll use [a python script](https://gist.github.com/myedibleenso/f233359445461a71ad37017393fe921f) to do this.
-
-```bash
-wget https://gist.githubusercontent.com/myedibleenso/f233359445461a71ad37017393fe921f/raw/982275ad8d5070e8c0bc5c07edcfec1cd804c611/fetch_nxml.py
-
-python fetch_nxml.py --pmcids PMC1234 PMC1235
-
-mv *.nxml path/to/my/input/directory/
-```
-
-## Step 3: Configure `application.conf`
+## Step 2: Configure `application.conf`
 
 _NOTE: This section assumes you've already cloned the `REACH` repository locally (`git clone https://github.com/clulab/reach.git`)._
 
@@ -50,7 +40,7 @@ Before running things, there are a few properties that may need to be updated in
 - `ignoreSections`
   - a list of paper sections that should be ignored when processing the input papers.  In order to be ignored, these strings must match the relevant fields in the `nxml` or `tsv` input files exactly
 
-## Step 4: Run `ReachCLI`
+## Step 3: Run `ReachCLI`
 
 ```scala
 sbt "run-main org.clulab.reach.ReachCLI"
