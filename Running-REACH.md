@@ -28,6 +28,7 @@ Before running things, there are a few properties that may need to be updated in
 
 - `threadLimit`
   - Use this to specify the number of papers to attempt to process in parallel
+  - Note that as you increase parallelization, you will also need to allocate more memory (RAM) in the project's [`.sbtopts` file](https://github.com/clulab/reach/blob/master/.sbtopts)
 
 ### Additional properties
 
