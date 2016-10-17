@@ -1,3 +1,23 @@
+# Running a single paper
+
+You can launch a web UI to process a paper at a time using the following command:
+
+```
+sbt "run-main org.clulab.reach.export.server.FileProcessorWebUI"
+```  
+
+The first submission can take awhile, as it must load the necessary model files.  Subsequent paper processing will be much faster.  
+
+Two output types are supported:
+
+1. "arizona" 
+  - a column-based format (tab-delimited `.tsv` file), where each row represents a distinct reaction observed in text
+  - [see the description](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
+2. "json" 
+  - document annotations and mentions serialized to `json`
+  - [See an example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
+
+# Running multiple papers
 ## Step 1: Prepare your input and output directories
 
 Create a directory for the documents to be read by Reach:
