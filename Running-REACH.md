@@ -58,11 +58,25 @@ Before running things, there are a few properties that may need to be updated in
 - `logging.logfile`
   - specify the path where the log file should be written
 
+- `logging.loglevel`
+  - specify the level for logging. Default: INFO level.
+
 - `ignoreSections`
   - a list of paper sections that should be ignored when processing the input papers.  In order to be ignored, these strings must match the relevant fields in the `nxml` or `tsv` input files exactly
+
+- `restart.useRestart`
+  - specify whether to log successfully processed input papers and/or whether to skip logged papers on subsequent processing runs. See restart section below for more information.
+
+- `restart.logfile`
+  - specify the path where the restart log file should be written. By default, the restart log file is written to the **output** directory; that is the directory specified by the `outDir` configuration varible (above).
 
 ## Step 3: Run `ReachCLI`
 
 ```scala
 sbt "run-main org.clulab.reach.ReachCLI"
 ```
+
+# Restart Capability
+
+If the restart capability is enabled by the `restart.useRestart` flag (`true` by default), ReachCLI will append the name of each successfully processed input file (one per line) to a log file (by default `restart.log`). The restart log file is located, by default, in the OUTPUT directory (as Reach might not have write permission on the input directory). When ReachCLI starts up it looks for and reads the restart log file to find which input files it can SKIP. The restart log file can be empty or missing, in which case ReachCLI will process (or reprocess if restarted) all input files. Input files which fail to process are not written to the restart log file. You can manually edit this text file to control which files are skipped during the run.
+
