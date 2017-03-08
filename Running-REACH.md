@@ -41,8 +41,8 @@ Before running things, there are a few properties that may need to be updated in
   - set this property to whatever you're using for `path/to/my/output/directory`
   - if this directory doesn't already exist, it will be created at runtime
 
-- `outputType`
-  - the output format to target for export of results.  We recommend "fries" or "arizona"
+- `outputTypes`
+  - the output formats to target for export of results.  We recommend "fries" or "arizona"
   - "fries" will produce a series of `.json` files for each paper
   - "arizona" will produced a column-based output file for each paper in [the format described in this document](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
 
