@@ -1,12 +1,12 @@
 # Creating a FAT JAR
 
-You can launch a web UI to process a paper at a time using the following command:
+Reach can be compiled, along with all its required dependencies, into a single JVM JAR file, known as a 'FAT' JAR. To produce a default FAT JAR for Reach:
 
 ```
-sbt "run-main org.clulab.reach.export.server.FileProcessorWebUI"
+sbt assembly
 ```  
 
-The first submission can take awhile, as it must load the necessary model files.  Subsequent paper processing will be much faster.  
+By default, the Reach FAT JAR runs in 'batch' mode: processing papers from an input directory and producing output into an output directory. (Both directories, and many other configuration options, may be specified in the `application.conf` configuration file). The Reach FAT JAR
 
 Two output types are supported:
 
