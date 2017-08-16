@@ -6,7 +6,20 @@ Reach can be compiled, along with all its required dependencies, into a single J
 sbt assembly
 ```  
 
-By default, the Reach FAT JAR runs in 'batch' mode: processing papers from an input directory and producing output into an output directory. (Both directories, and many other configuration options, may be specified in the `application.conf` configuration file). The Reach FAT JAR
+By default, the Reach FAT JAR runs in 'batch' mode: processing papers from an input directory and producing output into an output directory. Both directories, and many other configuration options, may be specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on 'batch' mode see the
+
+The FAT JAR may also be configured to run a different main program. For instance, to produce a FAT JAR which runs the Reach Shell, compile it like this:
+
+```
+sbt -DmainClass=org.clulab.reach.ReachShell assembly
+```
+
+To produce a FAT JAR which runs a small web service to process files, compile the FAT JAR like this:
+
+```
+sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI.scala assembly
+```
+
 
 Two output types are supported:
 
