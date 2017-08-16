@@ -8,7 +8,7 @@ sbt assembly
 
 The resulting FAT JAR will be located in the `target/scala-2.11` subdirectory and will be named with the current project version number and the suffix '-FAT.jar' (e.g., `reach-1.3.5-FAT.jar`)
 
-By default, the Reach FAT JAR runs in 'batch' mode: processing papers from an input directory and producing output into an output directory. Both directories, and many other configuration options, may be specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on running Reach over multiple papers ('batch' mode) see the [Running Reach](https://github.com/clulab/reach/wiki/Using-Reach-from-a-FAT-JAR) Wiki page.
+By default, the Reach FAT JAR runs in 'batch' mode: processing papers from an input directory and producing output into an output directory. Both directories, and many other configuration options, may be specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on running Reach over multiple papers ('batch' mode) see the [Running Reach](https://github.com/clulab/reach/wiki/Running-Reach) Wiki page.
 
 The FAT JAR may also be configured to run a different main program. For instance, to produce a FAT JAR which runs the interactive Reach Shell, compile it like this:
 
