@@ -19,7 +19,7 @@ sbt -DmainClass=org.clulab.reach.ReachShell assembly
 To produce a FAT JAR which runs a small web service to process files, compile the FAT JAR like this:
 
 ```
-sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI.scala assembly
+sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI assembly
 ```
 
 
