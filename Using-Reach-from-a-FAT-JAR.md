@@ -34,7 +34,7 @@ To run the Reach FAT JAR, simply call it from using the Java runtime system:
 java -jar reach-1.3.5-FAT.jar
 ```
 
-Additional runtime arguments to the embedded main program may be provided on the command line after the JAR name. For example, when starting the file processing server, you may specify a port for the server to use as follows:
+Additional runtime arguments to the embedded main program may be provided on the command line after the JAR name. For example, when starting a FAT JAR previously compiled to run the file processing server, you may specify a port for the server to use as follows:
 
 ```
 java -jar reach-1.3.5-FAT.jar --port 8088
