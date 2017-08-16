@@ -26,10 +26,12 @@ sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI assembly
 
 To run the Reach FAT JAR, simply call it from using the Java runtime system:
 
-```scala
-sbt "run-main org.clulab.reach.RunReachCLI"
+```
+java -jar reach-1.3.5-FAT.jar
 ```
 
-# Restart Capability
+Additional arguments to the embedded 'main' program may be provided on the command line after the JAR name. For example, when starting the file processing server, you may specify a port for the server to use as follows:
 
-If the restart capability is enabled by the `restart.useRestart` flag (`true` by default), ReachCLI will append the name of each successfully processed input file (one per line) to a log file (by default `restart.log`). The restart log file is located, by default, in the OUTPUT directory, as Reach might not have write permission on the input directory. When ReachCLI starts up it looks for and reads the restart log file to find which input files it can SKIP. The restart log file can be empty or missing, in which case ReachCLI will process (or reprocess if restarted) all input files. Input files which fail to process are not written to the restart log file. You can manually edit this text file to control which files are skipped during the run.
+```
+java -jar reach-1.3.5-FAT.jar --port 8088
+```
