@@ -1,22 +1,3 @@
-# Running a single paper
-
-You can launch a web UI to process a paper at a time using the following command:
-
-```
-sbt "run-main org.clulab.reach.export.server.FileProcessorWebUI"
-```  
-
-The first submission can take awhile, as it must load the necessary model files.  Subsequent paper processing will be much faster.  
-
-Two output types are supported:
-
-1. "arizona" 
-  - a column-based format (tab-delimited `.tsv` file), where each row represents a distinct reaction observed in text
-  - [see the description](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
-2. "json" 
-  - document annotations and mentions serialized to `json`
-  - [See an example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
-
 # Running multiple papers
 ## Step 1: Prepare your input and output directories
 
@@ -79,3 +60,22 @@ sbt "run-main org.clulab.reach.RunReachCLI"
 # Restart Capability
 
 If the restart capability is enabled by the `restart.useRestart` flag (`true` by default), ReachCLI will append the name of each successfully processed input file (one per line) to a log file (by default `restart.log`). The restart log file is located, by default, in the OUTPUT directory, as Reach might not have write permission on the input directory. When ReachCLI starts up it looks for and reads the restart log file to find which input files it can SKIP. The restart log file can be empty or missing, in which case ReachCLI will process (or reprocess if restarted) all input files. Input files which fail to process are not written to the restart log file. You can manually edit this text file to control which files are skipped during the run.
+
+# Running a single paper
+
+You can launch a web UI to process a paper at a time using the following command:
+
+```
+sbt "run-main org.clulab.reach.export.server.FileProcessorWebUI"
+```  
+
+The first submission can take awhile, as it must load the necessary model files.  Subsequent paper processing will be much faster.  
+
+Two output types are supported:
+
+1. "arizona" 
+  - a column-based format (tab-delimited `.tsv` file), where each row represents a distinct reaction observed in text
+  - [see the description](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
+2. "json" 
+  - document annotations and mentions serialized to `json`
+  - [See an example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
