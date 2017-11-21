@@ -60,7 +60,7 @@ To create a FAT JAR which runs the web service, compile the FAT JAR like this:
 sbt -DmainClass=org.clulab.reach.export.server.ApiServer assembly
 ```
 
-To run the web service from the previously compiled FAT JAR you must first start the Server process, then start the web server, as follows:
+To run the web service from the previously compiled FAT JAR you must first start the Server process, then start the web service, as follows:
 ```
 java -cp ./reach-1.4.1-SNAPSHOT-FAT.jar org.clulab.processors.server.ProcessorServer
 java -jar reach-1.4.1-SNAPSHOT-FAT.jar
