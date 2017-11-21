@@ -2,7 +2,7 @@
 
 _**NOTE: Reach must be minimally configured to specify where to find input files for processing.**_
 
-Input and output directories, and many other configuration options, are specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on configuring Reach see the [Running Reach](https://github.com/clulab/reach/wiki/Running-Reach) Wiki page.
+Input and output directories, and many other configuration options, are specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on configuring Reach see **Step 2** on the [Running Reach](https://github.com/clulab/reach/wiki/Running-Reach) Wiki page.
 
 ## Creating a FAT JAR
 
@@ -66,7 +66,7 @@ java -cp ./reach-1.4.1-SNAPSHOT-FAT.jar org.clulab.processors.server.ProcessorSe
 java -jar reach-1.4.1-SNAPSHOT-FAT.jar
 ```
 
-By default, the web service will run on port **8080** on the **localhost**. An alternative port and/or host may be specified with additional arguments as follows:
+By default, the web service will run on port **8080** on the localhost. An alternative port may be specified with an additional argument as follows:
 ```
-java -jar reach-1.4.1-SNAPSHOT-FAT.jar --host myhost.org --port 8088
+java -jar reach-1.4.1-SNAPSHOT-FAT.jar --port 8088
 ```
