@@ -28,17 +28,28 @@ sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI assembly
 
 ## Running the FAT JAR
 
+_**Note: As of version 1.4.0, Reach now requires a separate Server process to be started before running Reach.**_
 
-To run the Reach FAT JAR, simply call it from using the Java runtime system:
+### Starting the Server from the FAT JAR
+
+To start the Server process from the FAT JAR, use the following Java runtime command:
 
 ```
-java -jar reach-1.4.0-FAT.jar
+java -cp ./reach-1.4.1-SNAPSHOT-FAT.jar org.clulab.processors.server.ProcessorServer
+```
+
+### Starting Reach from the FAT JAR
+
+Next, run Reach from the same FAT JAR, again using the Java runtime system (note that this command will default to using whichever `mainClass` you specified when you compiled the FAT JAR (as previously described):
+
+```
+java -jar reach-1.4.1-SNAPSHOT-FAT.jar
 ```
 
 Additional runtime arguments to the embedded main program may be provided on the command line after the JAR name. For example, when starting a FAT JAR previously compiled to run the file processing server, you may specify a port for the server to use as follows:
 
 ```
-java -jar reach-1.4.0-FAT.jar --port 8088
+java -jar reach-1.4.1-SNAPSHOT-FAT.jar --port 8088
 ```
 
 ## Reach Configuration
