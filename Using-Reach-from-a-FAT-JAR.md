@@ -1,6 +1,6 @@
 ## Reach Configuration
 
-_**NOTE: Reach must be minimally configured, usually before compilation, to specify where to find input files for processing**_
+_**NOTE: Reach must be minimally configured, usually before compilation, to specify where to find input files for processing.**_
 
 Input and output directories, and many other configuration options, are specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on configuring Reach see the [Running Reach](https://github.com/clulab/reach/wiki/Running-Reach) Wiki page.
 
@@ -12,15 +12,17 @@ Reach can be compiled, along with all its required dependencies, into a single J
 sbt assembly
 ```  
 
-The resulting FAT JAR will be located in the `target/scala-2.11` subdirectory and will be named with the current project version number and the suffix '-FAT.jar' (e.g., `reach-1.4.1-SNAPSHOT-FAT.jar`)
+The resulting FAT JAR will be located in the `target/scala-2.11` subdirectory and will be named with the current project version number and the suffix `-FAT.jar` (e.g., `reach-1.4.1-SNAPSHOT-FAT.jar`)
 
-The default Reach FAT JAR runs a main program to do 'batch' mode processing: reading papers from an input directory and producing result files into an output directory. This is equivalent to running the main program `org.clulab.reach.RunReachCLI` using `sbt`. A FAT JAR may also be produced which runs a different main program. For instance, to produce a FAT JAR which runs the interactive Reach Shell, compile it like this:
+The default Reach FAT JAR runs a main program to do 'batch' mode processing: reading papers from an input directory and producing result files into an output directory. This is equivalent to running the main program `org.clulab.reach.RunReachCLI` using `sbt`.
+
+A FAT JAR may also be produced which runs a different main program. For instance, to produce a FAT JAR which runs the interactive Reach Shell, compile it like this:
 
 ```
 sbt -DmainClass=org.clulab.reach.ReachShell assembly
 ```
 
-As mentioned, compiling a FAT JAR with no `mainClass` specification, produces a FAT JAR which will run the batch mode program. Such a FAT JAR file could (redundantly) be created like this:
+As mentioned, compiling a FAT JAR with no `mainClass` specification produces a FAT JAR which will run the batch mode program. Such a FAT JAR file could also (redundantly) be created like this:
 
 ```
 sbt -DmainClass=org.clulab.reach.RunReachCLI assembly
