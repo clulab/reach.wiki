@@ -1,6 +1,6 @@
 ## Reach Configuration
 
-_**NOTE: Reach must be minimally configured, usually before compilation, to specify where to find input files for processing.**_
+_**NOTE: Reach must be minimally configured to specify where to find input files for processing.**_
 
 Input and output directories, and many other configuration options, are specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on configuring Reach see the [Running Reach](https://github.com/clulab/reach/wiki/Running-Reach) Wiki page.
 
@@ -22,7 +22,7 @@ A FAT JAR may also be produced which runs a different main program. For instance
 sbt -DmainClass=org.clulab.reach.ReachShell assembly
 ```
 
-As mentioned, compiling a FAT JAR with no `mainClass` specification produces a FAT JAR which will run the batch mode program. Such a FAT JAR file could also (redundantly) be created like this:
+As mentioned, compiling a FAT JAR with no `mainClass` specification produces a FAT JAR which will run the batch mode program. The creation of such a FAT JAR file could (redundantly) also be specified like this:
 
 ```
 sbt -DmainClass=org.clulab.reach.RunReachCLI assembly
@@ -65,7 +65,7 @@ To run the web service from the previously compiled FAT JAR:
 java -jar reach-1.4.1-SNAPSHOT-FAT.jar
 ```
 
-By default, the web service will run on port **8080** on the **localhost**. An alternative service port and/or host may be specified with additional arguments as follows:
+By default, the web service will run on port **8080** on the **localhost**. An alternative port and/or host may be specified with additional arguments as follows:
 ```
 java -jar reach-1.4.1-SNAPSHOT-FAT.jar --host myhost.org --port 8088
 ```
