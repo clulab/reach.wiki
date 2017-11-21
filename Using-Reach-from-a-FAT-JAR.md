@@ -55,16 +55,17 @@ As an alternative to batch mode, it is possible to create a FAT JAR which runs a
 
 _**NOTE: Do not confuse this internal web service with the separate Server process which Reach now requires.**_
 
-To use the web service, compile the FAT JAR like this:
-
+To create a FAT JAR which runs the web service, compile the FAT JAR like this:
 ```
 sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI assembly
 ```
 
-### Running the Web Service from the FAT JAR
-
-To run the web service from the previously compiled FAT JAR, you may specify a port for the web service to use as follows:
-
+To run the web service from the previously compiled FAT JAR:
 ```
-java -jar reach-1.4.1-SNAPSHOT-FAT.jar --port 8088
+java -jar reach-1.4.1-SNAPSHOT-FAT.jar
+```
+
+By default, the web service will run on port **8080** on the **localhost**. An alternative service port and/or host may be specified with additional arguments as follows:
+```
+java -jar reach-1.4.1-SNAPSHOT-FAT.jar --host myhost.org --port 8088
 ```
