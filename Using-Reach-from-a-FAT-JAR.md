@@ -1,3 +1,7 @@
+## Reach Configuration
+
+Input and output directories, and many other configuration options, are specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on running Reach see the [Running Reach](https://github.com/clulab/reach/wiki/Running-Reach) Wiki page.
+
 ## Creating a FAT JAR
 
 Reach can be compiled, along with all its required dependencies, into a single JVM JAR file, known as a 'FAT' JAR. To produce a default FAT JAR for Reach:
@@ -20,15 +24,9 @@ As mentioned, compiling a FAT JAR with no `mainClass` specification, produces a 
 sbt -DmainClass=org.clulab.reach.RunReachCLI assembly
 ```
 
-As an alternative to batch mode, it is possible to create a FAT JAR which runs a small web service to process files. To use the web service, compile the FAT JAR like this:
-
-```
-sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI assembly
-```
-
 ## Running the FAT JAR
 
-_**Note: As of version 1.4.0, Reach now requires a separate Server process to be started before running Reach.**_
+_**NOTE: As of version 1.4.0, Reach now requires a separate Server process to be started before running Reach.**_
 
 ### Starting the Server from the FAT JAR
 
@@ -46,12 +44,24 @@ Next, run Reach from the same FAT JAR, again using the Java runtime system (note
 java -jar reach-1.4.1-SNAPSHOT-FAT.jar
 ```
 
-Additional runtime arguments to the embedded main program may be provided on the command line after the JAR name. For example, when starting a FAT JAR previously compiled to run the file processing server, you may specify a port for the server to use as follows:
+Additional runtime arguments to the embedded main program may be provided on the command line after the JAR name.
+
+## Internal Web Service
+
+As an alternative to batch mode, it is possible to create a FAT JAR which runs a small web service to process files via HTTP requests.
+
+_**NOTE: Do not confuse this internal web service with the separate Server process which Reach now requires.
+
+To use the web service, compile the FAT JAR like this:
+
+```
+sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI assembly
+```
+
+### Running the Web Service from the FAT JAR
+
+To run the web service from the previously compiled FAT JAR, you may specify a port for the web service to use as follows:
 
 ```
 java -jar reach-1.4.1-SNAPSHOT-FAT.jar --port 8088
 ```
-
-## Reach Configuration
-
-Input and output directories, and many other configuration options, may be specified in the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) configuration file. For more information on running Reach see the [Running Reach](https://github.com/clulab/reach/wiki/Running-Reach) Wiki page.
