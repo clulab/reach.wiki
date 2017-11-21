@@ -20,13 +20,14 @@ As mentioned, compiling a FAT JAR with no `mainClass` specification, produces a 
 sbt -DmainClass=org.clulab.reach.RunReachCLI assembly
 ```
 
-To produce a FAT JAR which runs a small web service to process files, compile the FAT JAR like this:
+As an alternative to batch mode, it is possible to create a FAT JAR which runs a small web service to process files. To use the web service, compile the FAT JAR like this:
 
 ```
 sbt -DmainClass=org.clulab.reach.export.server.FileProcessorWebUI assembly
 ```
 
 ## Running the FAT JAR
+
 
 To run the Reach FAT JAR, simply call it from using the Java runtime system:
 
