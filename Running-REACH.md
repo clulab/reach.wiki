@@ -75,13 +75,13 @@ If the restart capability is enabled by the `restart.useRestart` flag (`true` by
 
 # Reach API and Internal Web Service
 
-Reach now includes a small internal web server which supports an HTTP-based API (Application Programming Interface) and a web UI to upload and process a single paper at a time.
+Reach now includes a small internal web service which supports an HTTP-based API (Application Programming Interface) and a web UI to upload and process a single paper at a time.
 
 _**NOTE: Do not confuse this internal web service with the separate Server process which Reach now requires to run.**_
 
-_**NOTE: The internal web server is intended for limited, local, private use. It is not secure and should not be exposed outside of your local firewall.**_
+_**NOTE: The internal web service is intended for limited, local, private use. It is not secure and should not be exposed outside of your local firewall.**_
 
-The internal web server is launched using the following command:
+The internal web service is launched using the following command:
 
 ```
 sbt 'run-main org.clulab.reach.export.server.ApiServer'
