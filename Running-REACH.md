@@ -23,8 +23,8 @@ Before running things, there are a few properties that may need to be updated in
   - if this directory doesn't already exist, it will be created at runtime
 
 - `outputTypes`
-  - the output formats to target for export of results.  We recommend "fries" or "arizona"
-  - "fries" will produce a series of `.json` files for each paper
+  - the output formats for the results.  We recommend "fries" or "arizona"
+  - "fries" will produce a series of `.json` files, one for each paper
   - "arizona" will produced a column-based output file for each paper in [the format described in this document](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
 
 - `threadLimit`
@@ -55,8 +55,7 @@ Before running things, there are a few properties that may need to be updated in
 
 _**NOTE: As of version 1.4.0, Reach now requires a Processors Server process to be started, in a separate JVM, before running Reach.**_
 
-To start a Server, 
-
+To start a Server:
 ```
 sbt 'run-main org.clulab.processors.server.ProcessorServer'
 ```
@@ -64,7 +63,6 @@ sbt 'run-main org.clulab.processors.server.ProcessorServer'
 ## Step 4: Run `ReachCLI`
 
 Once the Server is started (**Step 3**), Reach can be run:
-
 ```
 sbt 'run-main org.clulab.reach.RunReachCLI'
 ```
@@ -75,29 +73,38 @@ If the restart capability is enabled by the `restart.useRestart` flag (`true` by
 
 # Reach API and Internal Web Service
 
-Reach now includes a small internal web service which supports an HTTP-based API (Application Programming Interface) and a web UI to upload and process a single paper at a time.
-
-_**NOTE: Do not confuse this internal web service with the separate Server process which Reach now requires to run.**_
+Reach now includes a small internal web service which supports an HTTP-based API (Application Programming Interface) and a web GUI to upload and process a single paper at a time.
 
 _**NOTE: The internal web service is intended for limited, local, private use. It is not secure and should not be exposed outside of your local firewall.**_
 
-The internal web service is launched using the following command:
+_**NOTE: Do not confuse this internal web service with the separate Server process which Reach now requires to run.**_
 
+To run the web service, you must first start the Server process (same as **Step 3** above), then start the web service, as follows:
 ```
+sbt 'run-main org.clulab.processors.server.ProcessorServer'
 sbt 'run-main org.clulab.reach.export.server.ApiServer'
 ```
 
 Open a browser window to port 8080 on your localhost to view documentation about using the HTTP-based API:
-
 ```http://localhost:8080/```
 
 Please remember that the first submission can take several minutes, as Reach must load the necessary model files.  Subsequent calls for processing will be much faster.  
 
+## File Uploading GUI
+
+The Reach internal web service also supports a 'File Uploader' page for uploading and processing a single input file. The File Uploader page is available at this URL:
+
+```http://localhost:8080/uploader``` 
+
 Several different output types are supported and are selected in the GUI dropdown box:
 
-1. "arizona" 
-  - a column-based format (tab-delimited `.tsv` file), where each row represents a distinct reaction observed in text
-  - [see the description](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
-2. "json" 
-  - document annotations and mentions serialized to `json`
+1. "fries"
+  - The Reach default output. Results are formatted as `json` with sentence, entity, and event mentions separated.
+2. "serial-json" 
+  - All document annotations and mentions are serialized to `json`. __WARNING__: this format is voluminous and can produce 10s of megabytes of output. Use it with caution.
   - [See an example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
+3. "arizona" 
+  - a column-based format (tab-delimited `.tsv` file), where each row represents a distinct event observed in the text
+  - [see the description](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
+4. "cmu"
+5. "csv" / "tsv"
