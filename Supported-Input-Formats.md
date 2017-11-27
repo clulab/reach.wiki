@@ -1,6 +1,6 @@
 # Input formats
 
-Currently, `Reach` can read papers formatted as `.nxml`, `.txt`, or `.tsv`.
+Currently, `Reach` can read papers formatted as `.nxml`, `.txt`, or `.tsv`/`.csv`.
 
 ## `.nxml` files
 
@@ -14,7 +14,7 @@ wget https://gist.githubusercontent.com/myedibleenso/f233359445461a71ad37017393f
 python fetch_nxml.py --pmcids PMC1234 PMC1235
 ```
 
-## `.tsv` or `.csv` files
+## `.tsv` and `.csv` files
 
 [The template for `.tsv`/`.csv` files](https://gist.github.com/myedibleenso/fb1f858a5664e12ff0448f4468b60842) can be retrieved with the following command:
 
@@ -22,9 +22,9 @@ python fetch_nxml.py --pmcids PMC1234 PMC1235
 wget https://gist.githubusercontent.com/myedibleenso/fb1f858a5664e12ff0448f4468b60842/raw/4eab1991eae4c89b1d5dffcb8c317bcd2f3cadd1/input-template.tsv
 ```
 
-The first three columns of the `.tsv` files should be 1) the paper's name, 2) the name of the section, and 3) the text for that section. 
+The first three columns of the `.tsv`/`.csv` files should be 1) the paper's name, 2) the name of the section, and 3) the text for that section. 
 
-**NOTE: Include a header in each `.tsv` file.  By default, the system will drop the first row of the file when reading, since it expects this to be the header.** 
+**NOTE: Include a header in each `.tsv`/`.csv` file.  By default, the system will drop the first row of the file when reading, since it expects this to be the header.** 
 
 ## `.txt` files
 
