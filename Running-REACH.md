@@ -51,10 +51,22 @@ Before running things, there are a few properties that may need to be updated in
 - `restart.logfile`
   - specify the path where the restart log file should be written. By default, the restart log file is written to the **output** directory; that is the directory specified by the `outDir` configuration varible (above).
 
-## Step 3: Run `ReachCLI`
+## Step 3: Start a Processors Server
 
-```scala
-sbt "run-main org.clulab.reach.RunReachCLI"
+_**NOTE: As of version 1.4.0, Reach now requires a Processors Server process to be started, in a separate JVM, before running Reach.**_
+
+To start a Processors Server, 
+
+```
+sbt 'run-main org.clulab.processors.server.ProcessorServer'
+```
+
+## Step 4: Run `ReachCLI`
+
+Once the Processors Server is started (**Step 3**), Reach can be run:
+
+```
+sbt 'run-main org.clulab.reach.RunReachCLI'
 ```
 
 # Restart Capability
