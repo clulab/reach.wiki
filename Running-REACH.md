@@ -32,13 +32,13 @@ Before running things, there are a few properties that may need to be updated in
   - `arizona` will produced a column-based output file for each paper in [the format described in this document](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing).
 
 - `threadLimit`
-  - Use this to specify the number of papers to attempt to process in parallel
-  - Note that as you increase parallelization, you will also need to allocate more memory (RAM) in the project's [`.sbtopts` file](https://github.com/clulab/reach/blob/master/.sbtopts)
+  - Use this to specify the number of papers to attempt to process in parallel.
+  - Note that as you increase parallelization, you will also need to allocate more memory (RAM) in the project's [`.sbtopts` file](https://github.com/clulab/reach/blob/master/.sbtopts).
 
 ### Additional properties
 
 - `withAssembly`
-  - Setting this to true will signal inclusion of causal precedence (i.e., reaction A causally precedes reaction B) information in the output
+  - Setting this to true will signal inclusion of causal precedence (i.e., reaction A causally precedes reaction B) information in the output.
 
 - `logging.logfile`
   - Specify the path where the log file should be written.
@@ -47,7 +47,7 @@ Before running things, there are a few properties that may need to be updated in
   - Specify the level for logging. Default: `INFO` level.
 
 - `ignoreSections`
-  - A list of paper sections that should be ignored when processing the input papers.  In order to be ignored, these strings must match the relevant fields in the `nxml` or `tsv` input files exactly
+  - A list of paper sections that should be ignored when processing the input papers. In order to be ignored, these strings must match the relevant fields in the `nxml` or `tsv` input files exactly.
 
 - `restart.useRestart`
   - Specify whether to log successfully processed input papers and/or whether to skip logged papers on subsequent processing runs. See restart section below for more information.
@@ -73,7 +73,9 @@ sbt 'run-main org.clulab.reach.RunReachCLI'
 
 # Restart Capability
 
-If the restart capability is enabled by the `restart.useRestart` flag (`true` by default), ReachCLI will append the name of each successfully processed input file (one per line) to a log file (by default `restart.log`). The restart log file is located, by default, in the OUTPUT directory, as Reach might not have write permission on the input directory. When ReachCLI starts up it looks for and reads the restart log file to find which input files it can SKIP. The restart log file can be empty or missing, in which case ReachCLI will process (or reprocess if restarted) all input files. Input files which fail to process are not written to the restart log file. You can manually edit this text file to control which files are skipped during the run.
+If the restart capability is enabled by the `restart.useRestart` flag (`true` by default), ReachCLI will append the name of each successfully processed input file (one per line) to a log file (by default `restart.log`). The restart log file is located, by default, in the OUTPUT directory, as Reach might not have write permission on the input directory.
+
+When ReachCLI starts up it looks for and reads the restart log file to find which input files it can SKIP. The restart log file can be empty or missing, in which case ReachCLI will process (or reprocess if restarted) all input files. Input files which fail to process are not written to the restart log file. You can manually edit this text file to control which files are skipped during the run.
 
 # Reach API and Internal Web Service
 
