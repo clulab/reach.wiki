@@ -79,7 +79,7 @@ _**NOTE: The internal web service is intended for limited, local, private use. I
 
 _**NOTE: Do not confuse this internal web service with the separate Server process which Reach now requires to run.**_
 
-To run the web service, you must first start the Server process (same as **Step 3** above), then start the web service, as follows:
+To run the web service, you must first start the Server process (same as **Step 3** above), then start the web service. Both steps are accomplished by the following:
 ```
 sbt 'run-main org.clulab.processors.server.ProcessorServer'
 sbt 'run-main org.clulab.reach.export.server.ApiServer'
@@ -92,7 +92,7 @@ Please remember that the first submission can take several minutes, as Reach mus
 
 ## File Uploading GUI
 
-The Reach internal web service also supports a 'File Uploader' page for uploading and processing a single input file. The File Uploader page is available at this URL:
+The Reach internal web service also supports a 'File Uploader' page for uploading and processing a single input file. The File Uploader page is available at the URL:
 
 ```http://localhost:8080/uploader``` 
 
@@ -106,6 +106,7 @@ Several different output types are supported and are selected in the GUI dropdow
   - [See a small example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
 3. "arizona" / "csv" / "tsv"
   - a column-based, tab-delimited format, where each row represents a distinct event observed in the text.
+  - `csv` and `tsv` are synonyms for specifying the `arizona` output format.
   - [see the description](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
 4. "cmu"
   - another column-based, tab-delimited format, where each row represents a distinct event observed in the text.
