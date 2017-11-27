@@ -7,7 +7,7 @@ Create a directory for the documents to be read by Reach:
 mkdir -p path/to/my/input/directory
 ```
 
-Move the papers you wish Reach to process to this directory, but please ensure that they are in one of our supported formats. [Details details on these formats, including instructions on how to retrieve papers formatted as `.nxml` from open access, can be found here](https://github.com/clulab/reach/wiki/Supported-Input-Formats).
+Move the papers you wish Reach to process to this directory, but please ensure that they are in one of our supported formats. [Details on these formats, including instructions on how to retrieve papers formatted as `.nxml` from Open Access, can be found here](https://github.com/clulab/reach/wiki/Supported-Input-Formats).
 
 ## Step 2: Configure `application.conf`
 
@@ -15,17 +15,21 @@ _NOTE: This section assumes you've already cloned the `REACH` repository locally
 
 Before running things, there are a few properties that may need to be updated in the project's config file.  You can find the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) file at `reach/main/src/main/resources/application.conf` 
 
+- `rootDir`
+  - this is the default top-level root directory path for input and output files and subdirectories. All other paths are based on this path but any or all can be changed individually.
+
 - `papersDir`
-  - set this property to whatever you're using for `path/to/my/input/directory`
+  - this is the path to the directory that stores the input `.nxml`, `.csv`, `.tsv`, and `.txt` files.
+  - This directory **must** exist before Reach is run.
 
 - `outDir`
-  - set this property to whatever you're using for `path/to/my/output/directory`
-  - if this directory doesn't already exist, it will be created at runtime
+  - this is the directory where the output files containing the extracted mentions (results) will be saved.
+  - if this directory doesn't already exist, it will be created at runtime.
 
 - `outputTypes`
-  - the output formats for the results.  We recommend "fries" or "arizona"
-  - "fries" will produce a series of JSON files, one for each paper
-  - "arizona" will produced a column-based output file for each paper in [the format described in this document](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
+  - a list of output formats for the results. We recommend "fries" or "arizona".
+  - `fries` will produce a series of JSON files, one for each paper.
+  - `arizona` will produced a column-based output file for each paper in [the format described in this document](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing).
 
 - `threadLimit`
   - Use this to specify the number of papers to attempt to process in parallel
