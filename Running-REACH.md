@@ -103,10 +103,10 @@ Several different output types are supported and are selected in the GUI dropdow
 2. "serial-json" 
   - All document annotations and mentions are serialized to JSON.
   - __WARNING__: this format is voluminous and can produce 10s of megabytes of output. Use it with caution.
-  - [See a small example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
+  - [see a small example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
 3. "arizona" / "csv" / "tsv"
-  - a column-based, tab-delimited format, where each row represents a distinct event observed in the text.
+  - A column-based, tab-delimited format, where each row represents a distinct event observed in the text.
   - `csv` and `tsv` are synonyms for specifying the `arizona` output format.
-  - [see the description](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
+  - [a more detailed description of the `arizona` format](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
 4. "cmu"
-  - another column-based, tab-delimited format, where each row represents a distinct event observed in the text.
+  - Another column-based, tab-delimited format, where each row represents a distinct event observed in the text.
