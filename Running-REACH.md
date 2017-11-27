@@ -24,7 +24,7 @@ Before running things, there are a few properties that may need to be updated in
 
 - `outputTypes`
   - the output formats for the results.  We recommend "fries" or "arizona"
-  - "fries" will produce a series of `.json` files, one for each paper
+  - "fries" will produce a series of JSON files, one for each paper
   - "arizona" will produced a column-based output file for each paper in [the format described in this document](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
 
 - `threadLimit`
@@ -99,12 +99,13 @@ The Reach internal web service also supports a 'File Uploader' page for uploadin
 Several different output types are supported and are selected in the GUI dropdown box:
 
 1. "fries"
-  - The Reach default output. Results are formatted as `json` with sentence, entity, and event mentions separated.
+  - The default output; in FRIES consortium JSON format. Results are formatted as JSON with sentence, entity, and event mentions separated.
 2. "serial-json" 
-  - All document annotations and mentions are serialized to `json`. __WARNING__: this format is voluminous and can produce 10s of megabytes of output. Use it with caution.
-  - [See an example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
-3. "arizona" 
-  - a column-based format (tab-delimited `.tsv` file), where each row represents a distinct event observed in the text
+  - All document annotations and mentions are serialized to JSON.
+  - __WARNING__: this format is voluminous and can produce 10s of megabytes of output. Use it with caution.
+  - [See a small example](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
+3. "arizona" / "csv" / "tsv"
+  - a column-based, tab-delimited format, where each row represents a distinct event observed in the text.
   - [see the description](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
 4. "cmu"
-5. "csv" / "tsv"
+  - another column-based, tab-delimited format, where each row represents a distinct event observed in the text.
