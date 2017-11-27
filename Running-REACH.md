@@ -16,18 +16,18 @@ _NOTE: This section assumes you've already cloned the `REACH` repository locally
 Before running things, there are a few properties that may need to be updated in the project's config file.  You can find the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) file at `reach/main/src/main/resources/application.conf` 
 
 - `rootDir`
-  - this is the default top-level root directory path for input and output files and subdirectories. All other paths are based on this path but any or all can be changed individually.
+  - This is the default top-level root directory path for input and output files and subdirectories. All other paths are based on this path but any or all can be changed individually.
 
 - `papersDir`
-  - this is the path to the directory that stores the input `.nxml`, `.csv`, `.tsv`, and `.txt` files.
+  - This is the path to the directory that stores the input `.nxml`, `.csv`, `.tsv`, and `.txt` files (i.e., the `path/to/my/input/directory` mentioned in **Step 1**.
   - This directory **must** exist before Reach is run.
 
 - `outDir`
-  - this is the directory where the output files containing the extracted mentions (results) will be saved.
-  - if this directory doesn't already exist, it will be created at runtime.
+  - This is the directory where the output files containing the extracted mentions (results) will be saved.
+  - If this directory doesn't already exist, it will be created at runtime.
 
 - `outputTypes`
-  - a list of output formats for the results. We recommend "fries" or "arizona".
+  - A list of output formats for the results (more than one may be specified). We recommend "fries" or "arizona".
   - `fries` will produce a series of JSON files, one for each paper.
   - `arizona` will produced a column-based output file for each paper in [the format described in this document](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing).
 
@@ -38,22 +38,22 @@ Before running things, there are a few properties that may need to be updated in
 ### Additional properties
 
 - `withAssembly`
-  - setting this to true will signal inclusion of causal precedence (i.e., reaction A causally precedes reaction B) information in the output
+  - Setting this to true will signal inclusion of causal precedence (i.e., reaction A causally precedes reaction B) information in the output
 
 - `logging.logfile`
-  - specify the path where the log file should be written
+  - Specify the path where the log file should be written.
 
 - `logging.loglevel`
-  - specify the level for logging. Default: INFO level.
+  - Specify the level for logging. Default: `INFO` level.
 
 - `ignoreSections`
-  - a list of paper sections that should be ignored when processing the input papers.  In order to be ignored, these strings must match the relevant fields in the `nxml` or `tsv` input files exactly
+  - A list of paper sections that should be ignored when processing the input papers.  In order to be ignored, these strings must match the relevant fields in the `nxml` or `tsv` input files exactly
 
 - `restart.useRestart`
-  - specify whether to log successfully processed input papers and/or whether to skip logged papers on subsequent processing runs. See restart section below for more information.
+  - Specify whether to log successfully processed input papers and/or whether to skip logged papers on subsequent processing runs. See restart section below for more information.
 
 - `restart.logfile`
-  - specify the path where the restart log file should be written. By default, the restart log file is written to the **output** directory; that is the directory specified by the `outDir` configuration varible (above).
+  - Specify the path where the restart log file should be written. By default, the restart log file is written to the **output** directory; that is the directory specified by the `outDir` configuration varible (above).
 
 ## Step 3: Start a Server
 
