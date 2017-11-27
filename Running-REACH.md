@@ -51,11 +51,11 @@ Before running things, there are a few properties that may need to be updated in
 - `restart.logfile`
   - specify the path where the restart log file should be written. By default, the restart log file is written to the **output** directory; that is the directory specified by the `outDir` configuration varible (above).
 
-## Step 3: Start a Processors Server
+## Step 3: Start a Server
 
 _**NOTE: As of version 1.4.0, Reach now requires a Processors Server process to be started, in a separate JVM, before running Reach.**_
 
-To start a Processors Server, 
+To start a Server, 
 
 ```
 sbt 'run-main org.clulab.processors.server.ProcessorServer'
@@ -63,7 +63,7 @@ sbt 'run-main org.clulab.processors.server.ProcessorServer'
 
 ## Step 4: Run `ReachCLI`
 
-Once the Processors Server is started (**Step 3**), Reach can be run:
+Once the Server is started (**Step 3**), Reach can be run:
 
 ```
 sbt 'run-main org.clulab.reach.RunReachCLI'
@@ -73,17 +73,27 @@ sbt 'run-main org.clulab.reach.RunReachCLI'
 
 If the restart capability is enabled by the `restart.useRestart` flag (`true` by default), ReachCLI will append the name of each successfully processed input file (one per line) to a log file (by default `restart.log`). The restart log file is located, by default, in the OUTPUT directory, as Reach might not have write permission on the input directory. When ReachCLI starts up it looks for and reads the restart log file to find which input files it can SKIP. The restart log file can be empty or missing, in which case ReachCLI will process (or reprocess if restarted) all input files. Input files which fail to process are not written to the restart log file. You can manually edit this text file to control which files are skipped during the run.
 
-# Running a single paper
+# Reach API and Internal Web Service
 
-You can launch a web UI to process a paper at a time using the following command:
+Reach now includes a small internal web server which supports an HTTP-based API (Application Programming Interface) and a web UI to upload and process a single paper at a time.
+
+_**NOTE: Do not confuse this internal web service with the separate Server process which Reach now requires to run.**_
+
+_**NOTE: The internal web server is intended for limited, local, private use. It is not secure and should not be exposed outside of your local firewall.**_
+
+The internal web server is launched using the following command:
 
 ```
-sbt "run-main org.clulab.reach.export.server.FileProcessorWebUI"
-```  
+sbt 'run-main org.clulab.reach.export.server.ApiServer'
+```
 
-The first submission can take awhile, as it must load the necessary model files.  Subsequent paper processing will be much faster.  
+Open a browser window to port 8080 on your localhost to view documentation about using the HTTP-based API:
 
-Two output types are supported:
+```http://localhost:8080/```
+
+Please remember that the first submission can take several minutes, as Reach must load the necessary model files.  Subsequent calls for processing will be much faster.  
+
+Several different output types are supported and are selected in the GUI dropdown box:
 
 1. "arizona" 
   - a column-based format (tab-delimited `.tsv` file), where each row represents a distinct reaction observed in text
