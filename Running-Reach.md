@@ -11,7 +11,7 @@ Move the papers you wish Reach to process to this directory, but please ensure t
 
 ## Step 2: Configure `application.conf`
 
-_NOTE: This section assumes you've already cloned the `REACH` repository locally (`git clone https://github.com/clulab/reach.git`)._
+_NOTE: This section assumes you've already cloned the `reach` repository locally (`git clone https://github.com/clulab/reach.git`)._
 
 Before running things, there are a few properties that may need to be updated in the project's config file.  You can find the [`application.conf`](https://github.com/clulab/reach/blob/master/main/src/main/resources/application.conf) file at `reach/main/src/main/resources/application.conf` 
 
