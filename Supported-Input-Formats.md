@@ -14,9 +14,9 @@ wget https://gist.githubusercontent.com/myedibleenso/f233359445461a71ad37017393f
 python fetch_nxml.py --pmcids PMC1234 PMC1235
 ```
 
-## `.tsv` files
+## `.tsv` or `.csv` files
 
-[The template for `.tsv` files](https://gist.github.com/myedibleenso/fb1f858a5664e12ff0448f4468b60842) can be retrieved with the following command:
+[The template for `.tsv`/`.csv` files](https://gist.github.com/myedibleenso/fb1f858a5664e12ff0448f4468b60842) can be retrieved with the following command:
 
 ```
 wget https://gist.githubusercontent.com/myedibleenso/fb1f858a5664e12ff0448f4468b60842/raw/4eab1991eae4c89b1d5dffcb8c317bcd2f3cadd1/input-template.tsv
