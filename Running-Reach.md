@@ -27,18 +27,14 @@ Before running things, there are a few properties that may need to be updated in
   - If this directory doesn't already exist, it will be created at runtime.
 
 - `outputTypes`
-  - A list of output formats for the results (more than one may be specified). We recommend "fries" or "arizona".
+  - A list of output formats for the results (more than one may be specified).
   - `fries` will produce a series of JSON files, one for each paper.
-  - `arizona` will produced a column-based output file for each paper in [the format described in this document](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing).
 
 - `threadLimit`
   - Use this to specify the number of papers to attempt to process in parallel.
   - Note that as you increase parallelization, you will also need to allocate more memory (RAM) in the project's [`.sbtopts` file](https://github.com/clulab/reach/blob/master/.sbtopts).
 
 ### Additional properties
-
-- `withAssembly`
-  - Setting this to true will signal inclusion of causal precedence (i.e., reaction A causally precedes reaction B) information in the output.
 
 - `logging.logfile`
   - Specify the path where the log file should be written.
@@ -110,9 +106,3 @@ Several different output types are supported and are selected in the GUI dropdow
   - All document annotations and mentions are serialized to JSON.
   - __WARNING__: this format is voluminous and can produce 10s of megabytes of output. Use it with caution.
   - [see a small example output](https://gist.github.com/myedibleenso/8383af789b37ba598ff64ddd12c8b35b#file-corefmentions-json)
-3. "arizona" / "csv" / "tsv"
-  - A column-based, tab-delimited format, where each row represents a distinct event observed in the text.
-  - `csv` and `tsv` are synonyms for specifying the `arizona` output format.
-  - [a more detailed description of the `arizona` format](https://docs.google.com/document/d/1lJu3Nbn_iayp7c82IIhmH4ghAx_MowVNwaVHcEOh_YI/edit?usp=sharing)
-4. "cmu"
-  - Another column-based, tab-delimited format, where each row represents a distinct event observed in the text.
