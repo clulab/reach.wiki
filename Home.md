@@ -5,7 +5,6 @@ Welcome to the reach wiki!
 ## How-tos
 - [Instructions on how to run Reach on one or more papers](https://github.com/clulab/reach/wiki/Running-REACH)
 - [Creating and using a Reach FAT JAR](https://github.com/clulab/reach/wiki/Using-Reach-from-a-FAT-JAR)
-- [Serializing mentions](https://github.com/clulab/reach/wiki/Results-serialization)
 - [Partial reference for the Results Visualizer](https://github.com/clulab/reach/wiki/Visualizer:-Entities-and-Events)
 
 ## Frequently Asked Questions
