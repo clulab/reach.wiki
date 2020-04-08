@@ -7,8 +7,7 @@
 
 ### *What license does Reach use?*
 
-We are moving to a dual license (free for research, not-so-free for commercial use).  More to come soon...
-
+Reach is available under a dual license (free for research, not-so-free for commercial use). 
 
 ### *What formats can Reach read?*
 
