@@ -42,19 +42,6 @@ If you use Reach, please cite this paper:
 }
 ```
 
-If you use the sieve-based assembly system for deduplication or event ordering (by causality), please cite this paper:
-
-```
-@inproceedings{GHP+:2016aa,
-  author       = {Gus Hahn-Powell and Dane Bell and Marco A. Valenzuela-Esc\'{a}rcega and Mihai Surdeanu},
-  title        = {This before That: Causal Precedence in the Biomedical Domain},
-  booktitle    = {Proceedings of the 2016 Workshop on Biomedical Natural Language Processing},
-  organization = {Association for Computational Linguistics}
-  year         = {2016}
-  Note         = {Paper available at \url{https://arxiv.org/abs/1606.08089}}
-}
-```
-
 If your work makes use of the coreference resolution system (used by default in Reach), please cite this paper:
 
 ```
