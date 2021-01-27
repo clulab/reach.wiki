@@ -51,20 +51,11 @@ Before running things, there are a few properties that may need to be updated in
 - `restart.logfile`
   - Specify the path where the restart log file should be written. By default, the restart log file is written to the **output** directory; that is the directory specified by the `outDir` configuration varible (above).
 
-## Step 3: Start a Server
-
-_**NOTE: As of version 1.4.0, Reach now requires a Processors Server process to be started, in a separate JVM, before running Reach.**_
-
-To start a Server:
-```
-sbt 'run-main org.clulab.processors.server.ProcessorServer'
-```
-
-## Step 4: Run `ReachCLI`
+## Step 3: Run `ReachCLI`
 
 Once the Server is started (**Step 3**), Reach can be run:
 ```
-sbt 'run-main org.clulab.reach.RunReachCLI'
+sbt 'runMain org.clulab.reach.RunReachCLI'
 ```
 
 # Restart Capability
@@ -83,8 +74,7 @@ _**NOTE: Do not confuse this internal web service with the separate Server proce
 
 To run the web service, you must first start the Server process (same as **Step 3** above), then start the web service. Both steps are accomplished by the following:
 ```
-sbt 'run-main org.clulab.processors.server.ProcessorServer'
-sbt 'run-main org.clulab.reach.export.server.ApiServer'
+sbt 'runMain org.clulab.reach.export.server.ApiServer'
 ```
 
 Open a browser window to port 8080 on your localhost to view documentation about using the HTTP-based API:
