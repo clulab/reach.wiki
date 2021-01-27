@@ -1,6 +1,6 @@
 ### *What do I need to compile and run Reach from source?*
 
-1. [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+1. [Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) or [Java 11](https://www.oracle.com/java/technologies/javase-jdk11-downloads.html)
 2. [`sbt`](http://www.scala-sbt.org/download.html) (any version will do, as the proper version will be retrieved at compile time)
 3. At least 5G of RAM ([see the `.sbtopts` file](https://github.com/clulab/reach/blob/master/.sbtopts))
 
