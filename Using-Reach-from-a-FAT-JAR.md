@@ -12,7 +12,7 @@ Reach can be compiled, along with all its required dependencies, into a single J
 sbt assembly
 ```  
 
-The resulting FAT JAR will be located in the `target/scala-2.11` subdirectory and will be named with the current project version number and the suffix `-FAT.jar` (e.g., `reach-1.4.1-SNAPSHOT-FAT.jar`)
+The resulting FAT JAR will be located in the `target/scala-2.12` subdirectory and will be named with the current project version number (`1.X.Y`) and the suffix `-FAT.jar` (e.g., `reach-1.X.Y-SNAPSHOT-FAT.jar`)
 
 The default Reach FAT JAR runs a main program to do 'batch' mode processing: reading papers from an input directory and producing result files into an output directory. This is equivalent to running the main program `org.clulab.reach.RunReachCLI` using `sbt`.
 
@@ -30,22 +30,12 @@ sbt -DmainClass=org.clulab.reach.RunReachCLI assembly
 
 ## Running the FAT JAR
 
-_**NOTE: As of version 1.4.0, Reach now requires a separate Server process to be started before running Reach.**_
-
-### Starting the Server process from the FAT JAR
-
-To start the Server process from the FAT JAR, use the following Java runtime command:
-
-```
-java -cp ./reach-1.4.1-SNAPSHOT-FAT.jar org.clulab.processors.server.ProcessorServer
-```
-
 ### Starting Reach from the FAT JAR
 
 After starting the Server, run Reach from the same FAT JAR, again using the Java runtime system:
 
 ```
-java -jar reach-1.4.1-SNAPSHOT-FAT.jar
+java -jar reach-1.X.Y-SNAPSHOT-FAT.jar
 ```
 This command will default to using whichever `mainClass` you specified when you compiled the FAT JAR (as previously described above). Additional runtime arguments to the embedded main program may be provided on the command line after the JAR name.
 
@@ -60,13 +50,12 @@ To create a FAT JAR which runs the web service, compile the FAT JAR like this:
 sbt -DmainClass=org.clulab.reach.export.server.ApiServer assembly
 ```
 
-To run the web service from the previously compiled FAT JAR you must first start the Server process, then start the web service, as follows:
+To run the web service from the previously compiled FAT JAR, start the web service, as follows:
 ```
-java -cp ./reach-1.4.1-SNAPSHOT-FAT.jar org.clulab.processors.server.ProcessorServer
-java -jar reach-1.4.1-SNAPSHOT-FAT.jar
+java -jar reach-1.X.Y-SNAPSHOT-FAT.jar
 ```
 
 By default, the web service will run on port **8080** on the localhost. An alternative port may be specified with an additional argument as follows:
 ```
-java -jar reach-1.4.1-SNAPSHOT-FAT.jar --port 8088
+java -jar reach-1.X.Y-SNAPSHOT-FAT.jar --port 8088
 ```
