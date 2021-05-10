@@ -29,3 +29,13 @@ The first three columns of the `.tsv`/`.csv` files should be 1) the paper's name
 ## `.txt` files
 
 You can simply dump the raw text that Reach should read into a `.txt` file.  Note that Reach will not attempt extensive preprocessing of such files, so you are advised to perform your own cleanup of the file first (removing LaTeX, acknowledgements, references, etc.).
+
+## `.ser` files
+
+[Pre-processing](#txt-files) files generates by `org.clulab.reach.RunAnnotationsCLI` will be finished and their output mentions will be saved in all the specified output formats
+
+## Pre-processing
+
+You can elect to pre-process input files and store serialized files containing the dependency parses and the numerous tag sequences for every document in the input directory.
+
+To generate the serialized files, run the class `org.clulab.reach.RunAnnotationsCLI`, which uses the same configuration fields as `org.clulab.reach.RunReachCLI`. A `.ser` file will be generated in the output directory for each input file. To finish processing the serialized files, move them into the input directory, and run `org.clulab.reach.RunReachCLI`
